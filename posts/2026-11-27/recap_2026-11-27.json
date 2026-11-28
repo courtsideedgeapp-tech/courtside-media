@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-27",
+ "hits": 3,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Julius Randle",
+   "market": "REB + AST",
+   "side": "UNDER",
+   "line": 11.5,
+   "final": 10,
+   "mins": 31,
+   "usual": 33,
+   "hit": true,
+   "team": "BKN"
+  },
+  {
+   "name": "Derrick White",
+   "market": "PTS + AST",
+   "side": "UNDER",
+   "line": 18.5,
+   "final": 13,
+   "mins": 31,
+   "usual": 30,
+   "hit": true,
+   "team": "BOS"
+  },
+  {
+   "name": "Jamal Shead",
+   "market": "PTS + AST",
+   "side": "UNDER",
+   "line": 14.5,
+   "final": 11,
+   "mins": 18,
+   "usual": 23,
+   "hit": true,
+   "team": "TOR"
+  }
+ ],
+ "season": [
+  72,
+  35
+ ],
+ "week": [
+  13,
+  4
+ ],
+ "insight": {
+  "kind": "blowout",
+  "margin": 24,
+  "winner": [
+   "PHI",
+   111
+  ],
+  "loser": [
+   "IND",
+   87
+  ],
+  "player": "Kelly Oubre Jr.",
+  "mins": 17,
+  "usual": 25,
+  "game": "PHI @ IND"
+ }
+}
