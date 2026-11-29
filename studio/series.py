@@ -1,4 +1,6 @@
 import subprocess, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from broll import bg_frame
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
@@ -128,7 +130,7 @@ def make(spec, out, preview=None):
 
     def frame(i):
         t = i / FPS
-        img = BGI.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+        img = bg_frame(t, BGI); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
         paste_logo(img, LOGO_SMALL, W // 2, 235, vis(t, 0, end0 - 0.1, 0.3, 0.35))
         tc(d, 345, spec["series"], F_KICK, OR, vis(t, 0, end0 - 0.1, 0.3, 0.3), sp=5) if False else None
         tc(d, 1700, "Research, not betting advice.", F_SMALL, MUTED, 0.9 * vis(t, 0, DUR, 0.3, 0.25))
@@ -335,7 +337,11 @@ if __name__ == "__main__":
         bad = [b for b in BAN if re.search(r"(?<![a-z])" + re.escape(b) + r"(?![a-z])", txt.lower())]
         if bad: sys.exit("BANNED TERMS in spec: " + ", ".join(bad))
         if "not betting advice" not in sp.get("caption", "").lower(): sys.exit("caption must say 'Research, not betting advice'")
-        sil = out + ".silent.mp4"; dur = make(sp, sil); add_beat(sil, out, dur); os.remove(sil); make_cover(out, sp.get("cover_t", 1.6))
+        sil = out + ".silent.mp4"; dur = make(sp, sil); add_beat(sil, out, dur); os.remove(sil)
+        if sp.get("voice") and os.environ.get("NO_VOICE") != "1":
+            from voice import mix_voice
+            vtmp = out + ".v.mp4"; mix_voice(out, sp["voice"], vtmp); os.replace(vtmp, out)
+        make_cover(out, sp.get("cover_t", 1.6))
         open(out[:-4] + ".txt", "w").write(sp["caption"]); print("ok", out, round(dur, 1))
     else:
         dur = make(VIDEOS[sys.argv[2]], sys.argv[3]); print("done", round(dur, 1))

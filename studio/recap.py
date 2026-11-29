@@ -5,6 +5,9 @@ usage: python3 studio/recap.py RECORD_JSON OUT_DIR [YYYY-MM-DD]
   OUT_DIR      writes recap_<date>.mp4 (with beat), recap_<date>.txt (caption), recap_<date>.json (facts)
   date         defaults to the latest fully graded day
 """
+import sys as _s, os as _o
+_s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from broll import bg_frame
 import json, os, re, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -188,7 +191,7 @@ def render(facts, out_silent):
     card_h, gap = 250, 50
     def frame(i):
         t = i / FPS
-        img = BGI.copy(); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+        img = bg_frame(t, BGI); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
         paste_logo(img, LOGO_SMALL, W // 2, 235, vis(t, 0, 9.8, 0.3, 0.3))
         text_c(d, 1700, "Research, not betting advice.", F_SMALL, MUTED, 0.9 * vis(t, 0, DUR, 0.3, 0.25))
         a = vis(t, 0.0, 2.6); k = ease_back(t / 0.7)
