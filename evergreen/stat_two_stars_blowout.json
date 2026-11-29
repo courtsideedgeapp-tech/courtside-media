@@ -1,0 +1,45 @@
+{
+ "id": "stat_two_stars_blowout",
+ "series": "STAT OF THE WEEK",
+ "why": "Durant and Maxey are two of the biggest names in the league; fans know a blowout when they see one.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "DURANT 25 MIN",
+    "MAXEY 26 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "A 38-point blowout. They usually play 34+."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 28  -  PHI 93, HOU 131",
+   "name": "DURANT + MAXEY",
+   "big": "25 + 26",
+   "bigsub": "minutes, usually 34 and 36",
+   "lines": [
+    "Durant: 25 min (usually 34)",
+    "Maxey: 26 min (usually 36)"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "A big margin means",
+    "a shorter night for stars."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 STAT OF THE WEEK: a 38-point blowout, and two stars cut their night short! 📉\n\nOn Nov 28, HOU beat PHI 131-93. Kevin Durant logged 25 minutes (he usually plays 34) and Tyrese Maxey logged 26 (usually 36). ⏱️ When the score gets out of hand, the stars watch the end from the bench.\n\nThe takeaway: a big margin means a shorter night for stars. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star's minutes got cut that surprised you? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #KevinDurant #TyreseMaxey"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "stat_low_total",
+ "series": "STAT OF THE WEEK",
+ "why": "ATL-BOS was a headline matchup; 87-86 is a score fans notice because it's so low.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "173 POINTS",
+    "IN ONE GAME"
+   ],
+   "colors": [
+    "GOLD",
+    "INK"
+   ],
+   "size": 170,
+   "sub": "The posted total was 224.5"
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 27  -  ATL 87, BOS 86",
+   "name": "COMBINED POINTS",
+   "big": "173",
+   "bigsub": "the posted total was 224.5",
+   "lines": [
+    "51.5 points under",
+    "Both teams scored well under their average"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Game totals swing a lot.",
+    "Read the range."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 STAT OF THE WEEK: a one-point game with only 173 points! 🧱\n\nOn Nov 27, ATL edged BOS 87-86. The posted total was 224.5, so the game finished 51.5 points under. 📉 Both teams scored well below their recent averages. Compare that to the 296 points in DEN vs CHI five days earlier!\n\nThe takeaway: game totals swing a lot, so read the range. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhat's the lowest-scoring game you've ever seen? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #GameTotals"
+}

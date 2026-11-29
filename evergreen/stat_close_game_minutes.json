@@ -1,0 +1,45 @@
+{
+ "id": "stat_close_game_minutes",
+ "series": "STAT OF THE WEEK",
+ "why": "Harper is a hyped rookie; a close game with fewer minutes is the kind of surprise fans talk about.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "HARPER",
+    "PLAYED 24 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "In a 3-point game. He usually plays 32."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 27  -  LAL 96, SAS 99",
+   "name": "DYLAN HARPER",
+   "big": "24 MIN",
+   "bigsub": "usually plays 32",
+   "lines": [
+    "8 minutes below his average",
+    "In a 3-point game"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Not every minutes drop",
+    "is a blowout."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 STAT OF THE WEEK: a 3-point game, and the hyped rookie played fewer minutes! 🤔\n\nDylan Harper usually plays 32 minutes. On Nov 27, SAS edged LAL 99-96, and he logged 24. ⏱️ A blowout can't explain this one. Minutes move for lots of reasons, so always read the box score.\n\nThe takeaway: not every minutes drop is a blowout. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhy do you think a rookie's minutes can dip in a close game? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #DylanHarper"
+}

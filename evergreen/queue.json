@@ -55,6 +55,102 @@
    "tiktok_post_id": 8877,
    "youtube_post_id": 8878,
    "slot": "am"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "stat_two_stars_blowout",
+   "title": "Stat of the week: Durant and Maxey minutes in a 38-pt blowout",
+   "type": "stat",
+   "mp4": "evergreen/stat_two_stars_blowout.mp4",
+   "cover": "evergreen/stat_two_stars_blowout_cover.jpg",
+   "caption": "evergreen/stat_two_stars_blowout.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "am"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "howto_overtime_totals",
+   "title": "How to research: why DEN-CHI hit 296 points (overtime)",
+   "type": "howto",
+   "mp4": "evergreen/howto_overtime_totals.mp4",
+   "cover": "evergreen/howto_overtime_totals_cover.jpg",
+   "caption": "evergreen/howto_overtime_totals.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "pm"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "myth_last_game",
+   "title": "Myth: the last game predicts the next (Tatum 6 then 12 rebounds)",
+   "type": "myth",
+   "mp4": "evergreen/myth_last_game.mp4",
+   "cover": "evergreen/myth_last_game_cover.jpg",
+   "caption": "evergreen/myth_last_game.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "am"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "stat_close_game_minutes",
+   "title": "Stat of the week: Dylan Harper 24 min in a 3-pt game",
+   "type": "stat",
+   "mp4": "evergreen/stat_close_game_minutes.mp4",
+   "cover": "evergreen/stat_close_game_minutes_cover.jpg",
+   "caption": "evergreen/stat_close_game_minutes.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "pm"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "howto_minutes_vs_points",
+   "title": "How to research: minutes are not production (Cade 5 pts in 33 min)",
+   "type": "howto",
+   "mp4": "evergreen/howto_minutes_vs_points.mp4",
+   "cover": "evergreen/howto_minutes_vs_points_cover.jpg",
+   "caption": "evergreen/howto_minutes_vs_points.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "am"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "myth_big_game",
+   "title": "Myth: one monster game changes the baseline (LeBron 47 PRA)",
+   "type": "myth",
+   "mp4": "evergreen/myth_big_game.mp4",
+   "cover": "evergreen/myth_big_game_cover.jpg",
+   "caption": "evergreen/myth_big_game.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "pm"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "howto_garbage_time",
+   "title": "How to research: what is garbage time (Trae Young 26 min)",
+   "type": "howto",
+   "mp4": "evergreen/howto_garbage_time.mp4",
+   "cover": "evergreen/howto_garbage_time_cover.jpg",
+   "caption": "evergreen/howto_garbage_time.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "am"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "stat_low_total",
+   "title": "Stat of the week: ATL 87, BOS 86 and a 173-point total",
+   "type": "stat",
+   "mp4": "evergreen/stat_low_total.mp4",
+   "cover": "evergreen/stat_low_total_cover.jpg",
+   "caption": "evergreen/stat_low_total.txt",
+   "status": "pending",
+   "media_id": null,
+   "slot": "pm"
   }
  ],
  "topics_used": [
@@ -68,6 +164,14 @@
   "myth_starters_30",
   "howto_variance",
   "stat_minutes_drop_week",
-  "stat_star_minutes"
+  "stat_star_minutes",
+  "stat_two_stars_blowout",
+  "howto_overtime_totals",
+  "myth_last_game",
+  "stat_close_game_minutes",
+  "howto_minutes_vs_points",
+  "myth_big_game",
+  "howto_garbage_time",
+  "stat_low_total"
  ]
 }

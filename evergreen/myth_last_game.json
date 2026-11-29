@@ -1,0 +1,51 @@
+{
+ "id": "myth_last_game",
+ "series": "PROP MYTHS",
+ "why": "Tatum is a face of the league; the 6 then 12 swing is a clean, fan-friendly example.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "MYTH"
+   ],
+   "colors": [
+    "RED"
+   ],
+   "size": 170,
+   "sub": "The last game predicts the next one"
+  },
+  {
+   "kind": "text",
+   "dur": 3.6,
+   "head": "THE FACT",
+   "lines": [
+    "One game is one data point,",
+    "not a trend."
+   ]
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 15 AND NOV 16  -  BOS",
+   "name": "JAYSON TATUM",
+   "big": "6, THEN 12",
+   "bigsub": "rebounds on back-to-back days",
+   "lines": [
+    "His average at the time: 6.1"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Don't chase the last game.",
+    "Look at the range."
+   ]
+  }
+ ],
+ "cover_t": 9.2,
+ "caption": "🏀 MYTH BUSTED: \"The last game predicts the next one.\" 🚫\n\nJayson Tatum grabbed 6 rebounds on Nov 15. The very next day, Nov 16, he grabbed 12. 📈 His average at the time was 6.1. One game is one data point, and the next one can look nothing like it!\n\nThe takeaway: don't chase the last game, look at the range. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhat's the biggest back-to-back swing you've seen from a star? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #JaysonTatum"
+}

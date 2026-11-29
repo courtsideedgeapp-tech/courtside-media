@@ -1,0 +1,52 @@
+{
+ "id": "myth_big_game",
+ "series": "PROP MYTHS",
+ "why": "LeBron is the most recognizable name in the sport; a 47-PRA night against a 29.8 average gets attention.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "MYTH"
+   ],
+   "colors": [
+    "RED"
+   ],
+   "size": 170,
+   "sub": "One monster game changes the baseline"
+  },
+  {
+   "kind": "text",
+   "dur": 3.6,
+   "head": "THE FACT",
+   "lines": [
+    "An average moves slowly.",
+    "One night is a blip."
+   ]
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 25",
+   "name": "LEBRON JAMES",
+   "big": "47 PRA",
+   "bigsub": "points + rebounds + assists",
+   "lines": [
+    "His average: 29.8",
+    "35 min, usually 32"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Wait for a pattern.",
+    "One night is not a new role."
+   ]
+  }
+ ],
+ "cover_t": 9.2,
+ "caption": "🏀 MYTH BUSTED: \"One monster game changes the baseline.\" 🚫\n\nLeBron James put up 47 points + rebounds + assists on Nov 25. His average is 29.8, and he played 35 minutes (usually 32). 🤯 A huge night is worth noticing, but one night doesn't rewrite a season of data.\n\nThe takeaway: wait for a pattern, one night is not a new role. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhat's the best single game you've seen from a veteran this season? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #LeBronJames"
+}
