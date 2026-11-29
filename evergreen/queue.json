@@ -11,7 +11,8 @@
    "status": "posted",
    "media_id": "18069098165545565",
    "tiktok_post_id": 7822,
-   "youtube_post_id": null
+   "youtube_post_id": null,
+   "slot": "am"
   },
   {
    "date": "2026-11-25",
@@ -24,7 +25,8 @@
    "status": "posted",
    "media_id": "18119687507595011",
    "tiktok_post_id": 8184,
-   "youtube_post_id": null
+   "youtube_post_id": null,
+   "slot": "am"
   },
   {
    "date": "2026-11-27",
@@ -37,7 +39,8 @@
    "status": "posted",
    "media_id": "17902018704395051",
    "tiktok_post_id": 8865,
-   "youtube_post_id": null
+   "youtube_post_id": null,
+   "slot": "am"
   },
   {
    "date": "2026-11-27",
@@ -50,7 +53,8 @@
    "status": "posted",
    "media_id": "17960954859298673",
    "tiktok_post_id": 8877,
-   "youtube_post_id": 8878
+   "youtube_post_id": 8878,
+   "slot": "am"
   }
  ],
  "topics_used": [
