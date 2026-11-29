@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-28",
+ "hits": 2,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Michael Porter Jr.",
+   "market": "PTS + REB",
+   "side": "OVER",
+   "line": 23.5,
+   "final": 30,
+   "mins": 37,
+   "usual": 33,
+   "hit": true,
+   "team": "BKN"
+  },
+  {
+   "name": "Kentavious Caldwell-Pope",
+   "market": "PTS + AST",
+   "side": "UNDER",
+   "line": 11.5,
+   "final": 18,
+   "mins": 25,
+   "usual": 24,
+   "hit": false,
+   "team": "PHI"
+  },
+  {
+   "name": "Day'Ron Sharpe",
+   "market": "PTS + REB + AST",
+   "side": "OVER",
+   "line": 18.5,
+   "final": 36,
+   "mins": 29,
+   "usual": 24,
+   "hit": true,
+   "team": "BKN"
+  }
+ ],
+ "season": [
+  74,
+  36
+ ],
+ "week": [
+  13,
+  4
+ ],
+ "insight": {
+  "kind": "blowout",
+  "margin": 38,
+  "winner": [
+   "HOU",
+   131
+  ],
+  "loser": [
+   "PHI",
+   93
+  ],
+  "player": "Tyrese Maxey",
+  "mins": 26,
+  "usual": 36,
+  "game": "PHI @ HOU"
+ }
+}
