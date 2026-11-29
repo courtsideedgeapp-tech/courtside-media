@@ -273,13 +273,13 @@ def stamp_first_frame(mp4):
         '-map','[v]','-map','[au]','-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',tmp], check=True)
     os.replace(tmp, mp4); os.remove(png)
 
-def make_cover(mp4):
+def make_cover(mp4, t=1.6):
     stamp_first_frame(mp4)
     # Frame 0 is near-black (elements animate in), so Instagram needs an explicit cover.
     # Take the settled frame at 1.6s, then shift the content down 170px so the logo and
     # headline survive Instagram's 3:4 center crop on the profile grid.
     cov = mp4.rsplit('.', 1)[0] + '_cover.jpg'
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss','1.6','-i',mp4,'-frames:v','1','-q:v','2',cov], check=True)
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss',str(t),'-i',mp4,'-frames:v','1','-q:v','2',cov], check=True)
     from PIL import Image, ImageDraw
     im = Image.open(cov).convert('RGB'); W, H = im.size
     out = im.copy(); ImageDraw.Draw(out).rectangle((0, 0, W, 1670), fill=(11, 13, 16))
@@ -335,7 +335,7 @@ if __name__ == "__main__":
         bad = [b for b in BAN if re.search(r"(?<![a-z])" + re.escape(b) + r"(?![a-z])", txt.lower())]
         if bad: sys.exit("BANNED TERMS in spec: " + ", ".join(bad))
         if "not betting advice" not in sp.get("caption", "").lower(): sys.exit("caption must say 'Research, not betting advice'")
-        sil = out + ".silent.mp4"; dur = make(sp, sil); add_beat(sil, out, dur); os.remove(sil); make_cover(out)
+        sil = out + ".silent.mp4"; dur = make(sp, sil); add_beat(sil, out, dur); os.remove(sil); make_cover(out, sp.get("cover_t", 1.6))
         open(out[:-4] + ".txt", "w").write(sp["caption"]); print("ok", out, round(dur, 1))
     else:
         dur = make(VIDEOS[sys.argv[2]], sys.argv[3]); print("done", round(dur, 1))
