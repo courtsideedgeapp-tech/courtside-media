@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-29",
+ "hits": 1,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Ayo Dosunmu",
+   "market": "PTS + REB",
+   "side": "OVER",
+   "line": 23.5,
+   "final": 40,
+   "mins": 38,
+   "usual": 32,
+   "hit": true,
+   "team": "MIN"
+  },
+  {
+   "name": "Ryan Conwell",
+   "market": "REB + AST",
+   "side": "UNDER",
+   "line": 4.5,
+   "final": 5,
+   "mins": 18,
+   "usual": 19,
+   "hit": false,
+   "team": "MIA"
+  },
+  {
+   "name": "Dillon Brooks",
+   "market": "PTS + REB",
+   "side": "OVER",
+   "line": 17.5,
+   "final": 15,
+   "mins": 28,
+   "usual": 29,
+   "hit": false,
+   "team": "PHX"
+  }
+ ],
+ "season": [
+  75,
+  38
+ ],
+ "week": [
+  11,
+  6
+ ],
+ "insight": {
+  "kind": "total",
+  "total": 198,
+  "diff": 30.5,
+  "dirn": "under",
+  "line": 228.5,
+  "winner": [
+   "LAL",
+   103
+  ],
+  "loser": [
+   "MEM",
+   95
+  ],
+  "game": "LAL @ MEM"
+ }
+}
