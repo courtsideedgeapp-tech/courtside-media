@@ -96,13 +96,14 @@ def caption(f):
     pct = round(100 * sh / max(1, sh + sm))
     sweep = h == n
     lead = {3: "🔥 CLEAN SWEEP", 2: "✅ 2 for 3", 1: "📉 1 for 3", 0: "🧊 Tough night"}.get(h, f"{h}/{n}") if n == 3 else f"{h}/{n}"
-    lines = [f"{lead}: last night's Heat Check went {h}-{n-h} 🏀"]
+    ins0 = f.get("insight")
+    lines = []
+    if ins0 and ins0["kind"] == "blowout":
+        lines.append(f"💥 {ins0['player']} played just {ins0['mins']} min (usually {ins0['usual']}) when {ins0['winner'][0]} beat {ins0['loser'][0]} {ins0['winner'][1]}-{ins0['loser'][1]}. Blowouts steal minutes!\n")
+    lines.append(f"{lead}: last night's Heat Check went {h}-{n-h} 🏀")
     for p in f["picks"]:
         lines.append(f"{'✅' if p['hit'] else '❌'} {p['name']} {p['side'].lower()} {p['line']} {p['market']} → {p['final']}")
     ins = f.get("insight")
-    if ins and ins["kind"] == "blowout":
-        lines.append(f"\n💥 Story of the night: {ins['winner'][0]} {ins['winner'][1]}, {ins['loser'][0]} {ins['loser'][1]}. "
-                     f"{ins['player']} played {ins['mins']} min (usually {ins['usual']}). Blowouts steal minutes!")
     lines.append(f"\n📈 Season Heat Check: {sh}-{sm} ({pct}%)")
     lines.append("🔑 Invite-only beta (free app): comment INVITE and we'll send you one.")
     lines.append("Every morning we break down the NBA stats and trends behind the numbers 🧠")
