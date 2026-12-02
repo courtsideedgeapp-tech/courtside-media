@@ -65,3 +65,7 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 - Captions: first line is a hook a stranger would stop for. Ask one question. Keep the invite line.
 - No prop lines, no season win records, no 'locks' language in any public caption.
 - Never buy followers or engagement.
+
+### Growth update (Dec 1 run 1)
+- Best 14-day Reels: myth "hot streak" (37 views, 61% skip), Durant/Maxey blowout stat (19 views, 77% skip), blowout report (15). Pick-list recaps: 0-3 views, ~100% skip. So: myths and star-minutes stories first, never pick-list recaps.
+- Dropped totals-vs-line topics (stat_low_total, howto_overtime_totals): gambling-adjacent and no traction. Creator: do not make totals/line videos; prefer myth topics about hot streaks, rest, star minutes.

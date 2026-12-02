@@ -92,23 +92,19 @@ def find_insight(odd):
 
 # ---------------------------------------------------------------- caption
 def caption(f):
-    h, n = f["hits"], f["n"]; sh, sm = f["season"]
-    pct = round(100 * sh / max(1, sh + sm))
-    sweep = h == n
-    lead = {3: "🔥 CLEAN SWEEP", 2: "✅ 2 for 3", 1: "📉 1 for 3", 0: "🧊 Tough night"}.get(h, f"{h}/{n}") if n == 3 else f"{h}/{n}"
+    # Growth rules Dec 1 2026: story first (star + minutes), no prop lines, no win records, no 'locks'.
     ins0 = f.get("insight")
     lines = []
     if ins0 and ins0["kind"] == "blowout":
-        lines.append(f"💥 {ins0['player']} played just {ins0['mins']} min (usually {ins0['usual']}) when {ins0['winner'][0]} beat {ins0['loser'][0]} {ins0['winner'][1]}-{ins0['loser'][1]}. Blowouts steal minutes!\n")
-    lines.append(f"{lead}: last night's Heat Check went {h}-{n-h} 🏀")
-    for p in f["picks"]:
-        lines.append(f"{'✅' if p['hit'] else '❌'} {p['name']} {p['side'].lower()} {p['line']} {p['market']} → {p['final']}")
-    ins = f.get("insight")
-    lines.append(f"\n📈 Season Heat Check: {sh}-{sm} ({pct}%)")
-    lines.append("🔑 Invite-only beta (free app): comment INVITE and we'll send you one.")
-    lines.append("Every morning we break down the NBA stats and trends behind the numbers 🧠")
-    lines.append("Research, not betting advice. Do the homework! 👇\nWhich result surprised you most?")
-    lines.append("\n#NBA #NBAStats #BasketballAnalytics #HeatCheck #CourtsideEdge #NBAHighlights")
+        lines.append(f"🪑 {ins0['player']} played just {ins0['mins']} min (usually {ins0['usual']}) when {ins0['winner'][0]} beat {ins0['loser'][0]} {ins0['winner'][1]}-{ins0['loser'][1]}.")
+        lines.append("When a game is decided early, even stars watch the 4th quarter from the bench. Blowouts steal minutes! 🏀\n")
+        lines.append(f"Did you see {ins0['player']} sit this one out? Tell us below 👇")
+    else:
+        lines.append("🏀 Last night's NBA minutes and game scripts, explained in 20 seconds.\n")
+        lines.append("Which player's minutes surprised you most? 👇")
+    lines.append("\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.")
+    lines.append("Research, not betting advice. Do the homework! 📊")
+    lines.append("\n#NBA #NBAStats #BasketballAnalytics #NBAMinutes #CourtsideEdge #LearnBasketball")
     return "\n".join(lines)
 
 # ---------------------------------------------------------------- drawing
