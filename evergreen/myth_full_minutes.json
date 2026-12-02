@@ -1,0 +1,54 @@
+{
+ "id": "myth_full_minutes",
+ "series": "PROP MYTHS",
+ "why": "Donovan Mitchell is a household name; 1 rebound in 36 minutes last night is the surprise, set against 4 rebounds in 35 minutes earlier.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "MITCHELL: 1 REB",
+    "IN 36 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: full minutes mean a full stat line"
+  },
+  {
+   "kind": "text",
+   "dur": 3.6,
+   "head": "THE FACT",
+   "lines": [
+    "Minutes give a player the chance.",
+    "They do not set the total."
+   ]
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 1  -  CLE",
+   "name": "DONOVAN MITCHELL",
+   "big": "1 REB",
+   "bigsub": "in 36 minutes (avg 4.5)",
+   "lines": [
+    "Nov 18: 4 REB in 35 min",
+    "Same minutes, different night"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Check the role,",
+    "not just the minutes."
+   ]
+  }
+ ],
+ "cover_t": 9.2,
+ "caption": "🏀 MYTH BUSTED: \"Full minutes mean a full stat line.\" 🚫\n\nDonovan Mitchell played a full 36 minutes on Dec 1 and grabbed just 1 rebound, against a 4.5 average. On Nov 18 he had 4 rebounds in 35 minutes. 🤯 Minutes give a player the chance, they do not set the total.\n\nThe takeaway: check the role, not just the minutes. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhat's the strangest stat line you've seen from a star who played all night? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #DonovanMitchell #Cavaliers"
+}

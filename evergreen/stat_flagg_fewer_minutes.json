@@ -1,0 +1,45 @@
+{
+ "id": "stat_flagg_fewer_minutes",
+ "series": "STAT OF THE WEEK",
+ "why": "Cooper Flagg is the most hyped rookie in the league; a 32-point-plus-assist night in a 2-point game is the kind of thing fans share.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "FLAGG: 32",
+    "IN 31 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "Points + assists, in a 2-point game"
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 22  -  DAL 116, UTA 114",
+   "name": "COOPER FLAGG",
+   "big": "32 PTS+AST",
+   "bigsub": "in 31 minutes (usually 34)",
+   "lines": [
+    "3 minutes below his usual",
+    "A 2-point game"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Minutes are the chance.",
+    "What he does with them is the story."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 FLAGG: 32 POINTS + ASSISTS in just 31 minutes! 🔥\n\nOn Nov 22, DAL edged UTA 116-114. Cooper Flagg logged 31 minutes, a bit under his usual 34, and still put up 32 points plus assists. ⏱️ Fewer minutes did not mean a smaller night.\n\nThe takeaway: minutes are the chance, what he does with them is the story. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nIs Flagg already the best rookie you've watched in years? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #CooperFlagg #Mavericks"
+}

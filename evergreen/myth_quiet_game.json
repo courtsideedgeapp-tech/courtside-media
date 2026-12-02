@@ -1,0 +1,54 @@
+{
+ "id": "myth_quiet_game",
+ "series": "PROP MYTHS",
+ "why": "Jalen Johnson is an All-Star; 36 points plus assists in a 5-point game shows a quiet game score does not mean a quiet star.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "J. JOHNSON: 36",
+    "PTS + AST"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: a low-scoring game means a quiet star"
+  },
+  {
+   "kind": "text",
+   "dur": 3.6,
+   "head": "THE FACT",
+   "lines": [
+    "A tight, low-scoring game",
+    "can still run through one star."
+   ]
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 1  -  ATL 100, MIA 105",
+   "name": "JALEN JOHNSON",
+   "big": "36 PTS+AST",
+   "bigsub": "in 37 minutes (usually 34)",
+   "lines": [
+    "The final was only 105-100",
+    "He played 3 minutes extra"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Read the role,",
+    "not the final score."
+   ]
+  }
+ ],
+ "cover_t": 9.2,
+ "caption": "🏀 MYTH BUSTED: \"A low-scoring game means a quiet star.\" 🚫\n\nThe Dec 1 game finished MIA 105, ATL 100, but Jalen Johnson still produced 36 points plus assists in 37 minutes (usually 34). 🤯 When a game is slow, the ball often runs through one player even more.\n\nThe takeaway: read the role, not the final score. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWho's the one player you trust to carry a slow game? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #JalenJohnson #Hawks"
+}

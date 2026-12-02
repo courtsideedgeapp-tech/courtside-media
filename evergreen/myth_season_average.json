@@ -1,0 +1,54 @@
+{
+ "id": "myth_season_average",
+ "series": "PROP MYTHS",
+ "why": "Scottie Barnes is a recognizable All-Star forward and his 9 assists came last night against a 4.9 average.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "BARNES: 9 AST",
+    "HE AVERAGES 4.9"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: the average tells you the night"
+  },
+  {
+   "kind": "text",
+   "dur": 3.6,
+   "head": "THE FACT",
+   "lines": [
+    "An average is the middle.",
+    "Real nights land on both sides."
+   ]
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 1  -  TOR 114, HOU 119",
+   "name": "SCOTTIE BARNES",
+   "big": "9 AST",
+   "bigsub": "vs a 4.9 average",
+   "lines": [
+    "Nov 23: 8 AST (avg 4.7)",
+    "Two big nights in 8 days"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Don't read one number",
+    "as the whole player."
+   ]
+  }
+ ],
+ "cover_t": 9.2,
+ "caption": "🏀 MYTH BUSTED: \"The season average tells you what he'll do.\" 🚫\n\nScottie Barnes had 9 assists on Dec 1 against a 4.9 average. On Nov 23 he had 8 against a 4.7 average. 🤯 An average is the middle of a range, and real nights land far on both sides of it.\n\nThe takeaway: don't read one number as the whole player. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star's average hides the biggest nights? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #ScottieBarnes #Raptors"
+}

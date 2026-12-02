@@ -1,0 +1,45 @@
+{
+ "id": "stat_sabonis_blowout",
+ "series": "STAT OF THE WEEK",
+ "why": "Sabonis is an All-Star big; a 21-point game where he sat 10 minutes under his usual is the blowout story fans have seen.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "SABONIS",
+    "PLAYED 24 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "In a 21-point game. He usually plays 34."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 18  -  PHX 128, SAC 107",
+   "name": "DOMANTAS SABONIS",
+   "big": "24 MIN",
+   "bigsub": "10 minutes below his usual 34",
+   "lines": [
+    "Usually 34 minutes",
+    "The margin was 21 points"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "When the score runs away,",
+    "even a workhorse sits."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 SABONIS PLAYED 24 MINUTES, and the score tells you why! 📉\n\nOn Nov 18, PHX beat SAC 128-107, a 21-point game. Domantas Sabonis logged 24 minutes when he usually plays 34. ⏱️ Even the league's biggest workhorses watch the end from the bench once a game is decided.\n\nThe takeaway: when the score runs away, even a workhorse sits. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star's minutes do you check first when a game gets out of hand? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #DomantasSabonis #Kings"
+}
