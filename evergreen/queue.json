@@ -71,7 +71,7 @@
    "youtube_post_id": 11421
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "id": "myth_last_game",
    "title": "Myth: the last game predicts the next (Tatum 6 then 12 rebounds)",
    "type": "myth",
@@ -83,7 +83,7 @@
    "slot": "am"
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "id": "stat_close_game_minutes",
    "title": "Stat of the week: Dylan Harper 24 min in a 3-pt game",
    "type": "stat",
@@ -95,7 +95,7 @@
    "slot": "pm"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "id": "howto_minutes_vs_points",
    "title": "How to research: minutes are not production (Cade 5 pts in 33 min)",
    "type": "howto",
@@ -128,12 +128,12 @@
    "mp4": "evergreen/howto_garbage_time.mp4",
    "cover": "evergreen/howto_garbage_time_cover.jpg",
    "caption": "evergreen/howto_garbage_time.txt",
-   "status": "pending",
+   "status": "dropped",
    "media_id": null,
    "slot": "am"
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-05",
    "id": "stat_sabonis_blowout",
    "title": "Sabonis played 24 min in a 21-point game",
    "type": "stat",
@@ -145,7 +145,7 @@
    "media_id": null
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-06",
    "id": "myth_season_average",
    "title": "Myth: the season average tells you the night (Barnes 9 AST)",
    "type": "myth",
@@ -157,7 +157,7 @@
    "media_id": null
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-02",
    "id": "stat_flagg_fewer_minutes",
    "title": "Flagg: 32 PTS+AST in 31 min",
    "type": "stat",
@@ -169,7 +169,7 @@
    "media_id": null
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "id": "myth_full_minutes",
    "title": "Myth: full minutes mean a full stat line (Mitchell 1 REB in 36 min)",
    "type": "myth",
@@ -181,7 +181,7 @@
    "media_id": null
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "id": "stat_bailey_24_twice",
    "title": "Ace Bailey played 24 min, twice",
    "type": "stat",
@@ -193,7 +193,7 @@
    "media_id": null
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-05",
    "id": "myth_quiet_game",
    "title": "Myth: a low-scoring game means a quiet star (J. Johnson 36 PTS+AST)",
    "type": "myth",

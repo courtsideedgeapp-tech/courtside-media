@@ -69,3 +69,7 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 ### Growth update (Dec 1 run 1)
 - Best 14-day Reels: myth "hot streak" (37 views, 61% skip), Durant/Maxey blowout stat (19 views, 77% skip), blowout report (15). Pick-list recaps: 0-3 views, ~100% skip. So: myths and star-minutes stories first, never pick-list recaps.
 - Dropped totals-vs-line topics (stat_low_total, howto_overtime_totals): gambling-adjacent and no traction. Creator: do not make totals/line videos; prefer myth topics about hot streaks, rest, star minutes.
+
+### Growth update (Dec 2 run 2)
+- 14d data: 1 follower; best Reels = hot-streak myth 37 views, LeBron "one monster game" myth 21, Durant/Maxey blowout stat 19 (skip 61-77%). Story-of-the-night Heat Check recaps 0-10 views, 100% skip. YouTube: Durant/Maxey stat got 217 views, far above anything else (Wemby 50, LeBron myth 12 so far) so named-star minutes stories travel best there.
+- Queue reordered: myths and named-star minutes stats first, one howto at the end, howto_garbage_time dropped. Overdue 12-01 slots were re-dated. Creator: keep howto to at most 1 in 8, pair every day as myth + star-minutes stat, and put the star name AND the minutes number in the hook line.
