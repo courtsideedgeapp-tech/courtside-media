@@ -73,3 +73,7 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 ### Growth update (Dec 2 run 2)
 - 14d data: 1 follower; best Reels = hot-streak myth 37 views, LeBron "one monster game" myth 21, Durant/Maxey blowout stat 19 (skip 61-77%). Story-of-the-night Heat Check recaps 0-10 views, 100% skip. YouTube: Durant/Maxey stat got 217 views, far above anything else (Wemby 50, LeBron myth 12 so far) so named-star minutes stories travel best there.
 - Queue reordered: myths and named-star minutes stats first, one howto at the end, howto_garbage_time dropped. Overdue 12-01 slots were re-dated. Creator: keep howto to at most 1 in 8, pair every day as myth + star-minutes stat, and put the star name AND the minutes number in the hook line.
+
+### Growth update (Dec 3 run 3)
+- LeBron "one monster game" myth: 24 IG views, 369 YouTube views (best yet). Star name + a number in the hook is the pattern; keep it. 14d IG views ~207, all from non-followers, 0 shares/saves, so ask the end-card question in a way that invites a reply, not a share.
+- Publishers missed 12-02 pm and all of 12-03. Queue re-dated to 12-04..12-08. Creator: do not stack more than 8 pending; publishers: if a slot is overdue, post it today instead of waiting.
