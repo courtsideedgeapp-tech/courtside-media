@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-03",
+ "hits": 2,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Sidy Cissoko",
+   "market": "3PM",
+   "side": "UNDER",
+   "line": 1.5,
+   "final": 0,
+   "mins": 28,
+   "usual": 25,
+   "hit": true,
+   "team": "POR"
+  },
+  {
+   "name": "Jaylon Tyson",
+   "market": "PTS + AST",
+   "side": "UNDER",
+   "line": 12.5,
+   "final": 7,
+   "mins": 28,
+   "usual": 24,
+   "hit": true,
+   "team": "CLE"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "market": "PTS",
+   "side": "UNDER",
+   "line": 17.5,
+   "final": 25,
+   "mins": 35,
+   "usual": 34,
+   "hit": false,
+   "team": "WAS"
+  }
+ ],
+ "season": [
+  82,
+  43
+ ],
+ "week": [
+  13,
+  8
+ ],
+ "insight": null
+}
