@@ -78,9 +78,12 @@
       "mp4": "evergreen/myth_last_game.mp4",
       "cover": "evergreen/myth_last_game_cover.jpg",
       "caption": "evergreen/myth_last_game.txt",
-      "status": "pending",
-      "media_id": null,
-      "slot": "am"
+      "status": "posted",
+      "media_id": "18001680206830681",
+      "slot": "am",
+      "tiktok_post_id": "paused",
+      "youtube_post_id": "13792",
+      "youtube_status": "queued: YouTube daily upload quota, auto-publishes ~2026-12-05 03:17 ET"
     },
     {
       "date": "2026-12-05",
