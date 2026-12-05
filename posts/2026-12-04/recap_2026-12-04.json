@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-04",
+ "hits": 1,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Onyeka Okongwu",
+   "market": "REB + AST",
+   "side": "UNDER",
+   "line": 11.5,
+   "final": 6,
+   "mins": 28,
+   "usual": 31,
+   "hit": true,
+   "team": "ATL"
+  },
+  {
+   "name": "Cooper Flagg",
+   "market": "PTS + AST",
+   "side": "UNDER",
+   "line": 31.5,
+   "final": 46,
+   "mins": 41,
+   "usual": 34,
+   "hit": false,
+   "team": "DAL"
+  },
+  {
+   "name": "Anfernee Simons",
+   "market": "AST",
+   "side": "UNDER",
+   "line": 1.5,
+   "final": 2,
+   "mins": 20,
+   "usual": 22,
+   "hit": false,
+   "team": "PHI"
+  }
+ ],
+ "season": [
+  83,
+  45
+ ],
+ "week": [
+  11,
+  10
+ ],
+ "insight": {
+  "kind": "total",
+  "total": 205,
+  "diff": 21.5,
+  "dirn": "under",
+  "line": 226.5,
+  "winner": [
+   "ATL",
+   107
+  ],
+  "loser": [
+   "PHI",
+   98
+  ],
+  "game": "PHI @ ATL"
+ }
+}
