@@ -77,3 +77,5 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 ### Growth update (Dec 3 run 3)
 - LeBron "one monster game" myth: 24 IG views, 369 YouTube views (best yet). Star name + a number in the hook is the pattern; keep it. 14d IG views ~207, all from non-followers, 0 shares/saves, so ask the end-card question in a way that invites a reply, not a share.
 - Publishers missed 12-02 pm and all of 12-03. Queue re-dated to 12-04..12-08. Creator: do not stack more than 8 pending; publishers: if a slot is overdue, post it today instead of waiting.
+
+- Dec 4: the recap fallback caption (no 20+ pt blowout) got 0 views; it now names the biggest minutes drop. Myths and stat videos with a named star keep winning (hot streak 37, LeBron 24, Durant/Maxey 19 IG views). Heat Check-style recaps stay at 0-3 views. Keep one named-star myth or stat per day.

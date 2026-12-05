@@ -100,8 +100,16 @@ def caption(f):
         lines.append("When a game is decided early, even stars watch the 4th quarter from the bench. Blowouts steal minutes! 🏀\n")
         lines.append(f"Did you see {ins0['player']} sit this one out? Tell us below 👇")
     else:
-        lines.append("🏀 Last night's NBA minutes and game scripts, explained in 20 seconds.\n")
-        lines.append("Which player's minutes surprised you most? 👇")
+        # Dec 4 growth fix: generic fallback got 0 views. Name the biggest minutes drop among last night's players.
+        drops = sorted(((p["usual"] - p["mins"], p) for p in f.get("picks", [])
+                        if p.get("mins") is not None and p.get("usual")), key=lambda x: -x[0])
+        if drops and drops[0][0] >= 4:
+            p0 = drops[0][1]
+            lines.append(f"⏱️ {p0['name']} played {p0['mins']} min last night (usually {p0['usual']}). Minutes follow the game script, not the average. 🏀\n")
+            lines.append(f"Did you notice {p0['name']}'s night? Tell us below 👇")
+        else:
+            lines.append("🏀 Last night's NBA minutes and game scripts, explained in 20 seconds.\n")
+            lines.append("Which player's minutes surprised you most? 👇")
     lines.append("\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.")
     lines.append("Research, not betting advice. Do the homework! 📊")
     lines.append("\n#NBA #NBAStats #BasketballAnalytics #NBAMinutes #CourtsideEdge #LearnBasketball")
