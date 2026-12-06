@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-05",
+ "hits": 1,
+ "n": 2,
+ "picks": [
+  {
+   "name": "Neemias Queta",
+   "market": "PTS + REB + AST",
+   "side": "OVER",
+   "line": 17.5,
+   "final": 18,
+   "mins": 19,
+   "usual": 24,
+   "hit": true,
+   "team": "BOS"
+  },
+  {
+   "name": "Donovan Clingan",
+   "market": "REB + AST",
+   "side": "OVER",
+   "line": 13.5,
+   "final": 8,
+   "mins": 28,
+   "usual": 28,
+   "hit": false,
+   "team": "POR"
+  }
+ ],
+ "season": [
+  84,
+  46
+ ],
+ "week": [
+  10,
+  10
+ ],
+ "insight": {
+  "kind": "total",
+  "total": 190,
+  "diff": 32.5,
+  "dirn": "under",
+  "line": 222.5,
+  "winner": [
+   "MEM",
+   102
+  ],
+  "loser": [
+   "POR",
+   88
+  ],
+  "game": "MEM @ POR"
+ }
+}
