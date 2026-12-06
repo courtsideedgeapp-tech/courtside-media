@@ -101,11 +101,15 @@ def caption(f):
         lines.append(f"Did you see {ins0['player']} sit this one out? Tell us below 👇")
     else:
         # Dec 4 growth fix: generic fallback got 0 views. Name the biggest minutes drop among last night's players.
-        drops = sorted(((p["usual"] - p["mins"], p) for p in f.get("picks", [])
+        # Dec 5 growth fix: also catch minutes UP (e.g. Flagg 41 vs usual 34); the Dec 4 and Dec 5 recaps fell to the generic caption (0 views).
+        moves = sorted(((abs(p["mins"] - p["usual"]), p) for p in f.get("picks", [])
                         if p.get("mins") is not None and p.get("usual")), key=lambda x: -x[0])
-        if drops and drops[0][0] >= 4:
-            p0 = drops[0][1]
-            lines.append(f"⏱️ {p0['name']} played {p0['mins']} min last night (usually {p0['usual']}). Minutes follow the game script, not the average. 🏀\n")
+        if moves and moves[0][0] >= 3:
+            p0 = moves[0][1]
+            if p0["mins"] >= p0["usual"]:
+                lines.append(f"⏱️ {p0['name']} played {p0['mins']} min last night (usually {p0['usual']}). When the game script says play, the minutes follow. 🏀\n")
+            else:
+                lines.append(f"⏱️ {p0['name']} played {p0['mins']} min last night (usually {p0['usual']}). Minutes follow the game script, not the average. 🏀\n")
             lines.append(f"Did you notice {p0['name']}'s night? Tell us below 👇")
         else:
             lines.append("🏀 Last night's NBA minutes and game scripts, explained in 20 seconds.\n")

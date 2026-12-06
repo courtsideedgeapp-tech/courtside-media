@@ -79,3 +79,5 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 - Publishers missed 12-02 pm and all of 12-03. Queue re-dated to 12-04..12-08. Creator: do not stack more than 8 pending; publishers: if a slot is overdue, post it today instead of waiting.
 
 - Dec 4: the recap fallback caption (no 20+ pt blowout) got 0 views; it now names the biggest minutes drop. Myths and stat videos with a named star keep winning (hot streak 37, LeBron 24, Durant/Maxey 19 IG views). Heat Check-style recaps stay at 0-3 views. Keep one named-star myth or stat per day.
+
+- Dec 5: publishers missed 12-04 pm and 12-05 am/pm; queue re-dated to 12-06..12-09. Tatum myth had the lowest skip rate (50%): a star name plus a "last game vs next game" number in the hook keeps working. Recap fallback caption now names any star whose minutes moved 3+ either way.
