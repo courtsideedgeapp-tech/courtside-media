@@ -16,3 +16,6 @@
   PROBLEM: evergreen publishers missed 12-04 pm and all of 12-05 (am + pm). Re-dated the 8 pending items to 12-06..12-09 (myth am + named-star stat pm, howto 12-09 am).
   Changes: recap.py fallback caption now also names a star whose minutes went UP or down by 3+ (the 12-04 recap had Flagg 41 min vs usual 34 but no 4+ drop, so it fell to the generic caption again and got 0 views). Queue as above.
   Bio still old (prop research / take the shot), website empty: reminder last sent Dec 4, next due Dec 7. Comments last 7d: only our own seed comments. Replies 0, invites 0 new (1 total, TikTok), hidden 0.
+2026-12-06 | followers 1 | 14d IG reel views ~120 (all non-followers) | best: LeBron myth 24 views/78% skip, Durant+Maxey stat 19/77%, Tatum myth 7/50% skip | worst: Heat Check/generic recaps 0-3 views, 100% skip | shares 0, saves 0 | YouTube 11-22..12-06: 876 views (LeBron myth 492, Durant/Maxey 218); TikTok analytics n/a
+  Changes: Week in Review no longer posts (win records in caption/slide broke the rule, 6 views); week_caption and blowout_caption stripped of records and 'prop' wording in series.py. EVERGREEN.md note added. Queue unchanged (myth am + star stat pm through 12-09).
+  Bio still old, website empty: reminder last sent Dec 4, next due Dec 7 (not sent today). Comments last 7d: only our own seed comments. Replies 0, invites 0 new, hidden 0.

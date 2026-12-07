@@ -297,16 +297,17 @@ def add_beat(silent, out, dur):
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", out])
 
 def week_caption(info):
-    days = " ".join(f"{d[0].title()} {d[1]}" for d in info["days"])
-    return (f"📊 WEEK IN REVIEW: {info['wh']}-{info['wm']} on the Heat Check! 🔥 ({info['pct']}% hit rate)\n\n"
-            f"🗓️ {days}\n\nThat's {info['sh']}-{info['sm']} on the season 🏀 Every morning we break down the NBA stats and trends behind the numbers 🧠\n\n"
-            "Research, not betting advice. Do the homework! 👇\nWhich night was your favorite?\n\n"
-            "#NBA #NBAStats #BasketballAnalytics #HeatCheck #CourtsideEdge #NBAHighlights")
+    # Dec 6 growth fix: no win records or hit rates in public captions (brand rule); lead with the story.
+    days = " ".join(f"{d[0].title()}" for d in info["days"])
+    return ("📊 WEEK IN REVIEW: seven nights of NBA minutes and game scripts, explained in 20 seconds 🏀\n\n"
+            f"🗓️ Nights covered: {days}\n\nEvery morning we break down the NBA stats and trends behind the minutes 🧠\n\n"
+            "Research, not betting advice. Do the homework! 👇\nWhich night surprised you most?\n\n"
+            "#NBA #NBAStats #BasketballAnalytics #NBAMinutes #CourtsideEdge #LearnBasketball")
 
 def blowout_caption(info):
     lines = ["💥 BLOWOUT REPORT: the biggest blowouts of the week and who sat 🪑\n"]
     for g, pl, mg, _ in info["rows"]: lines.append(f"🏀 {g} ({mg}-pt margin): {pl}")
-    lines += ["\nBig margins cut starters' minutes, and that changes every prop on the board 📉",
+    lines += ["\nBig margins cut starters' minutes, and that changes the whole game script 📉",
               "\nResearch, not betting advice. Do the homework! 👇\nWhat was the most lopsided game you watched?",
               "\n#NBA #NBAStats #BasketballAnalytics #NBABlowouts #CourtsideEdge #NBAHighlights"]
     return "\n".join(lines)
