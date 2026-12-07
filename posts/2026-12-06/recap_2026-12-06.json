@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-06",
+ "hits": 3,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Kris Dunn",
+   "market": "PTS + REB",
+   "side": "OVER",
+   "line": 7.5,
+   "final": 11,
+   "mins": 21,
+   "usual": 25,
+   "hit": true,
+   "team": "LAC"
+  },
+  {
+   "name": "Goga Bitadze",
+   "market": "PTS + REB",
+   "side": "OVER",
+   "line": 11.5,
+   "final": 17,
+   "mins": 29,
+   "usual": 15,
+   "hit": true,
+   "team": "ORL"
+  },
+  {
+   "name": "Kenrich Williams",
+   "market": "PTS",
+   "side": "OVER",
+   "line": 7.5,
+   "final": 9,
+   "mins": 27,
+   "usual": 23,
+   "hit": true,
+   "team": "OKC"
+  }
+ ],
+ "season": [
+  87,
+  46
+ ],
+ "week": [
+  12,
+  8
+ ],
+ "insight": {
+  "kind": "blowout",
+  "margin": 27,
+  "winner": [
+   "UTA",
+   136
+  ],
+  "loser": [
+   "MIL",
+   109
+  ],
+  "player": "Mo Bamba",
+  "mins": 3,
+  "usual": 20,
+  "game": "MIL @ UTA"
+ }
+}
