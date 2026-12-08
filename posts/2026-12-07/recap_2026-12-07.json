@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-07",
+ "hits": 3,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Allen Graves",
+   "market": "PTS + REB + AST",
+   "side": "UNDER",
+   "line": 17.5,
+   "final": 4,
+   "mins": 20,
+   "usual": 20,
+   "hit": true,
+   "team": "TOR"
+  },
+  {
+   "name": "Isaac Okoro",
+   "market": "PTS + AST",
+   "side": "UNDER",
+   "line": 11.5,
+   "final": 3,
+   "mins": 19,
+   "usual": 25,
+   "hit": true,
+   "team": "CHI"
+  },
+  {
+   "name": "Jeremiah Fears",
+   "market": "PTS + AST",
+   "side": "UNDER",
+   "line": 23.5,
+   "final": 17,
+   "mins": 25,
+   "usual": 33,
+   "hit": true,
+   "team": "NOP"
+  }
+ ],
+ "season": [
+  90,
+  46
+ ],
+ "week": [
+  14,
+  6
+ ],
+ "insight": {
+  "kind": "blowout",
+  "margin": 28,
+  "winner": [
+   "IND",
+   138
+  ],
+  "loser": [
+   "MIA",
+   110
+  ],
+  "player": "Tyrese Haliburton",
+  "mins": 21,
+  "usual": 30,
+  "game": "MIA @ IND"
+ }
+}
