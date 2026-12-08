@@ -83,3 +83,7 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 - Dec 5: publishers missed 12-04 pm and 12-05 am/pm; queue re-dated to 12-06..12-09. Tatum myth had the lowest skip rate (50%): a star name plus a "last game vs next game" number in the hook keeps working. Recap fallback caption now names any star whose minutes moved 3+ either way.
 
 - Dec 6: Week in Review (win-record slide and caption, 10-10 / 84-46) breaks the no-records rule and got 6 views at 83% skip; Sunday post is switched off in WEEKLY.md and the caption no longer shows records. Blowout Report stays (15 views). Queue unchanged: myth am + named-star stat pm already scheduled through 12-09; today's pm Flagg slot is overdue, publish it today.
+
+### Growth update (Dec 7 run 7)
+- 14d IG: 1 follower, ~100 views, 0 shares/saves. Recaps naming obscure players (Mo Bamba 3 min, Queta 19 min) got 0-1 views. Rule: NEVER name a non-star in a recap or evergreen caption; recap.py now only names players in evergreen/stars.json, else uses a game-level blowout line.
+- Best remains star + number myths/stats (LeBron 24 views IG / 492 YT, Durant+Maxey 19 / 218 YT, Tatum 7 views with 50% skip).

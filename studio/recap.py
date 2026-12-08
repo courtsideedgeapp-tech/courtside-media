@@ -95,7 +95,15 @@ def caption(f):
     # Growth rules Dec 1 2026: story first (star + minutes), no prop lines, no win records, no 'locks'.
     ins0 = f.get("insight")
     lines = []
-    if ins0 and ins0["kind"] == "blowout":
+    _st = _stars()
+    # Dec 7 growth fix: obscure names (Mo Bamba, Queta) got 0 views. Only name players in stars.json; otherwise use a game-level story.
+    if ins0 and ins0["kind"] == "blowout" and ins0["player"] not in _st:
+        ins0 = dict(ins0, player=None)
+    if ins0 and ins0["kind"] == "blowout" and ins0["player"] is None:
+        lines.append(f"🪑 A {ins0['winner'][1]-ins0['loser'][1]}-point blowout: {ins0['winner'][0]} {ins0['winner'][1]}, {ins0['loser'][0]} {ins0['loser'][1]}. The starters didn't finish it.")
+        lines.append("When a game is decided early, even stars watch the 4th quarter from the bench. Blowouts steal minutes! 🏀\n")
+        lines.append("Which blowout have you watched lately where the stars sat? Tell us below 👇")
+    elif ins0 and ins0["kind"] == "blowout":
         lines.append(f"🪑 {ins0['player']} played just {ins0['mins']} min (usually {ins0['usual']}) when {ins0['winner'][0]} beat {ins0['loser'][0]} {ins0['winner'][1]}-{ins0['loser'][1]}.")
         lines.append("When a game is decided early, even stars watch the 4th quarter from the bench. Blowouts steal minutes! 🏀\n")
         lines.append(f"Did you see {ins0['player']} sit this one out? Tell us below 👇")
@@ -103,7 +111,7 @@ def caption(f):
         # Dec 4 growth fix: generic fallback got 0 views. Name the biggest minutes drop among last night's players.
         # Dec 5 growth fix: also catch minutes UP (e.g. Flagg 41 vs usual 34); the Dec 4 and Dec 5 recaps fell to the generic caption (0 views).
         moves = sorted(((abs(p["mins"] - p["usual"]), p) for p in f.get("picks", [])
-                        if p.get("mins") is not None and p.get("usual")), key=lambda x: -x[0])
+                        if p.get("mins") is not None and p.get("usual") and p.get("name") in _st), key=lambda x: -x[0])
         if moves and moves[0][0] >= 3:
             p0 = moves[0][1]
             if p0["mins"] >= p0["usual"]:
