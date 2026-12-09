@@ -210,6 +210,30 @@
    "status": "pending",
    "media_id": null,
    "slot": "am"
+  },
+  {
+   "date": "2026-12-11",
+   "id": "myth_same_minutes",
+   "title": "Myth: same minutes, same night (Maxey 31 then 21 PTS+AST in 36 min)",
+   "type": "myth",
+   "mp4": "evergreen/myth_same_minutes.mp4",
+   "cover": "evergreen/myth_same_minutes_cover.jpg",
+   "caption": "evergreen/myth_same_minutes.txt",
+   "slot": "am",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2026-12-12",
+   "id": "myth_minutes_ceiling",
+   "title": "Myth: usual minutes are a ceiling (Flagg 41 min, 46 PTS+AST)",
+   "type": "myth",
+   "mp4": "evergreen/myth_minutes_ceiling.mp4",
+   "cover": "evergreen/myth_minutes_ceiling_cover.jpg",
+   "caption": "evergreen/myth_minutes_ceiling.txt",
+   "slot": "am",
+   "status": "pending",
+   "media_id": null
   }
  ],
  "topics_used": [
@@ -237,6 +261,8 @@
   "stat_flagg_fewer_minutes",
   "myth_full_minutes",
   "stat_bailey_24_twice",
-  "myth_quiet_game"
+  "myth_quiet_game",
+  "myth_same_minutes",
+  "myth_minutes_ceiling"
  ]
 }

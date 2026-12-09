@@ -1,0 +1,61 @@
+{
+ "id": "myth_same_minutes",
+ "series": "PROP MYTHS",
+ "why": "Tyrese Maxey is a household-name guard; 31 then 21 PTS+AST in the exact same 36 minutes is a clean, surprising contrast fans can check themselves.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "MAXEY: 31, THEN 21",
+    "IN THE SAME 36 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: same minutes, same night"
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE FACT",
+   "lines": [
+    "Minutes give a player the chance.",
+    "They do not copy last night."
+   ]
+  },
+  {
+   "kind": "rows",
+   "dur": 5.4,
+   "kick": "TYRESE MAXEY  -  36 MIN BOTH NIGHTS",
+   "rows": [
+    [
+     "Oct 28",
+     "PTS + AST",
+     "31",
+     "36 min"
+    ],
+    [
+     "Nov 21",
+     "PTS + AST",
+     "21",
+     "36 min"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Same minutes,",
+    "different night."
+   ]
+  }
+ ],
+ "cover_t": 8.4,
+ "caption": "🏀 MYTH BUSTED: \"Same minutes means the same night.\" 🚫\n\nTyrese Maxey played 36 minutes on Oct 28 and had 31 points plus assists. On Nov 21 he played 36 minutes again and had 21. 🤯 Same minutes, a 10-point swing.\n\nThe takeaway: minutes are the chance, not a copy of last time. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star has the wildest night-to-night swings you've watched? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #TyreseMaxey #Sixers"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "myth_minutes_ceiling",
+ "series": "PROP MYTHS",
+ "why": "Cooper Flagg is the most hyped rookie in the league; 41 minutes against a usual 34 and a 46-point-plus-assist night is the kind of game fans already talked about.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "FLAGG: 41 MIN",
+    "USUALLY 34"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: usual minutes are a ceiling"
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE FACT",
+   "lines": [
+    "Usual minutes are an average.",
+    "Game flow can move them."
+   ]
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 4  -  DAL",
+   "name": "COOPER FLAGG",
+   "big": "46 PTS+AST",
+   "bigsub": "in 41 minutes (usually 34)",
+   "lines": [
+    "7 minutes above his usual",
+    "Season average: 31.4"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Usual minutes are a start,",
+    "not a limit."
+   ]
+  }
+ ],
+ "cover_t": 8.4,
+ "caption": "🏀 MYTH BUSTED: \"A star's usual minutes are a ceiling.\" 🚫\n\nCooper Flagg usually plays about 34 minutes. On Dec 4 he played 41 and finished with 46 points plus assists, far above his 31.4 average. 🔥 When the game needs him, the minutes follow.\n\nThe takeaway: usual minutes are a starting point, not a limit. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nIs Flagg the best rookie you've watched in years? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #CooperFlagg #Mavericks"
+}
