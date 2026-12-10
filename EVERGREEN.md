@@ -92,3 +92,8 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 - 14d IG: 1 follower, ~120 views, 0 shares/saves, no outside comments. The Dec 8 recap naming Haliburton (a star) got 8 views in under 8 hours, the best recap since Dec 1, so the stars-only naming rule is working. Obscure-name recaps (Bamba, Queta) stay at 0-1.
 - Publishers missed Dec 6 pm, Dec 7 pm, Dec 8 am and Dec 8 pm. Publisher step 2 now catches up overdue items; pending items re-dated to Dec 9-13 (myth am + star stat pm, howto last). Creator: top up from Dec 9 forward.
 - Best formats unchanged: star + number myth or minutes stat. Next test: put the star's name in the very first caption line of every myth (already the pattern) and keep recap hooks star-only.
+
+### Growth update (Dec 9 run 9)
+- 14d: IG 129 views (about 5 reach/day, 1 follower, 0 shares/saves) vs YouTube 881 views. YouTube Shorts is where named-star myths/stats travel (LeBron 492, Durant+Maxey 218), so never skip the YouTube step. IG reach stays tiny until followers exist, so the owner's daily outside-account comments (with a real stat) are the main IG lever.
+- Keep: star name + number in the first caption line; stars-only naming in recaps. Still no totals/line topics, no records.
+- Publishers keep missing slots (Dec 9 pm Flagg not posted by 8:47pm ET). Publisher: post the earliest overdue item first, then today's.
