@@ -97,3 +97,6 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 - 14d: IG 129 views (about 5 reach/day, 1 follower, 0 shares/saves) vs YouTube 881 views. YouTube Shorts is where named-star myths/stats travel (LeBron 492, Durant+Maxey 218), so never skip the YouTube step. IG reach stays tiny until followers exist, so the owner's daily outside-account comments (with a real stat) are the main IG lever.
 - Keep: star name + number in the first caption line; stars-only naming in recaps. Still no totals/line topics, no records.
 - Publishers keep missing slots (Dec 9 pm Flagg not posted by 8:47pm ET). Publisher: post the earliest overdue item first, then today's.
+
+### Growth update (Dec 10 run 10)
+- 14d: IG ~128 views, 1 follower, 0 shares/saves; YouTube 890 views. No IG post on Dec 10 (recap blocked by ungraded record, evergreen publishers missed). Pending queue re-dated to Dec 11-14. Publishers: if several slots are overdue, post the earliest one per run and do not wait for the exact slot time.
