@@ -100,3 +100,7 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 
 ### Growth update (Dec 10 run 10)
 - 14d: IG ~128 views, 1 follower, 0 shares/saves; YouTube 890 views. No IG post on Dec 10 (recap blocked by ungraded record, evergreen publishers missed). Pending queue re-dated to Dec 11-14. Publishers: if several slots are overdue, post the earliest one per run and do not wait for the exact slot time.
+
+### Growth update (Dec 11 run)
+- Named-star myths with one number still best on IG (Barnes 10 views/67% skip on 12-11). YouTube spike on 11-30/12-02 did not repeat (later posts 2-4 views), so do not over-read it.
+- Creator, next top-up: make a "two stars in a 50-pt blowout" stat from CLE 89, MIA 139 on 12-10 (James Harden 26 min vs 34 usual, Bam Adebayo 23 vs 34), same format as Durant/Maxey (best stat so far). Verify numbers in record.json first.
