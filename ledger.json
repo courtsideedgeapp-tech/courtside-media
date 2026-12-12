@@ -34,7 +34,8 @@
     "blowout_report": [
       "2026-11-13",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-10"
     ]
   },
   "tiktok_ready": {
@@ -161,6 +162,9 @@
       "instagram": "17899867032614582",
       "youtube_post": 15867,
       "youtube_status": "queued by ScheduleNChill (daily upload limit), due 2026-12-09 03:12 ET"
+    },
+    "blowout_report_2026-12-10": {
+      "instagram": "17927474520220970"
     }
   }
 }
