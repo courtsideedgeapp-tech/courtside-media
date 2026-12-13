@@ -104,3 +104,6 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 ### Growth update (Dec 11 run)
 - Named-star myths with one number still best on IG (Barnes 10 views/67% skip on 12-11). YouTube spike on 11-30/12-02 did not repeat (later posts 2-4 views), so do not over-read it.
 - Creator, next top-up: make a "two stars in a 50-pt blowout" stat from CLE 89, MIA 139 on 12-10 (James Harden 26 min vs 34 usual, Bam Adebayo 23 vs 34), same format as Durant/Maxey (best stat so far). Verify numbers in record.json first.
+
+## Growth note Dec 12
+Low-scoring games are the missing mirror of the blowout story: BOS played a 178-total-point game on 12-11 and Derrick White logged 36 min (usually 30), Paul George 37 (usually 31). Next top-up: one stat video "slow game, stars play MORE" with those numbers (both are in stars.json-class names; confirm George in stars.json first). Blowout winner for 12-10 MIA/CLE is inconsistent between notes; verify in record.json before using.
