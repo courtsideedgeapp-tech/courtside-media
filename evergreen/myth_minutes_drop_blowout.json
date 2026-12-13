@@ -1,0 +1,45 @@
+{
+ "id": "myth_minutes_drop_blowout",
+ "series": "PROP MYTHS",
+ "why": "Jalen Johnson is an All-Star forward; 9 minutes (usually 34) in a 7-point game shows a minutes drop is not always a blowout.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "JALEN JOHNSON",
+    "PLAYED 9 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "MYTH: a minutes drop means a blowout"
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 12  -  ATL 121, POR 114",
+   "name": "JALEN JOHNSON",
+   "big": "9 MIN",
+   "bigsub": "usually plays 34",
+   "lines": [
+    "A 7-point game",
+    "The score can't explain it"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "The score is one clue.",
+    "Always read the box score."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 JALEN JOHNSON PLAYED 9 MINUTES in a 7-point game! 🤔\n\nMYTH BUSTED: \"A big minutes drop always means a blowout.\" On Dec 12, ATL beat POR 121-114. Jalen Johnson logged 9 minutes when he usually plays 34. ⏱️ A close score can't explain that one. Minutes move for reasons the final score never shows.\n\nThe takeaway: the score is one clue, so always read the box score. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhat's the strangest minutes drop you've seen from a star? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #JalenJohnson #Hawks"
+}

@@ -236,6 +236,54 @@
    "slot": "am",
    "status": "pending",
    "media_id": null
+  },
+  {
+   "date": "2026-12-15",
+   "id": "myth_losers_only_sit",
+   "title": "Myth: only the losing team's stars sit (Adebayo 23 min on the winner)",
+   "type": "myth",
+   "mp4": "evergreen/myth_losers_only_sit.mp4",
+   "cover": "evergreen/myth_losers_only_sit_cover.jpg",
+   "caption": "evergreen/myth_losers_only_sit.txt",
+   "slot": "am",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2026-12-15",
+   "id": "stat_slow_game_more_minutes",
+   "title": "Tatum 41 min in a slow game: stars play more",
+   "type": "stat",
+   "mp4": "evergreen/stat_slow_game_more_minutes.mp4",
+   "cover": "evergreen/stat_slow_game_more_minutes_cover.jpg",
+   "caption": "evergreen/stat_slow_game_more_minutes.txt",
+   "slot": "pm",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2026-12-16",
+   "id": "myth_minutes_drop_blowout",
+   "title": "Myth: a minutes drop means a blowout (Jalen Johnson 9 min)",
+   "type": "myth",
+   "mp4": "evergreen/myth_minutes_drop_blowout.mp4",
+   "cover": "evergreen/myth_minutes_drop_blowout_cover.jpg",
+   "caption": "evergreen/myth_minutes_drop_blowout.txt",
+   "slot": "am",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2026-12-16",
+   "id": "stat_haliburton_blowout",
+   "title": "Haliburton 21 min in a 28-point game",
+   "type": "stat",
+   "mp4": "evergreen/stat_haliburton_blowout.mp4",
+   "cover": "evergreen/stat_haliburton_blowout_cover.jpg",
+   "caption": "evergreen/stat_haliburton_blowout.txt",
+   "slot": "pm",
+   "status": "pending",
+   "media_id": null
   }
  ],
  "topics_used": [
@@ -265,6 +313,10 @@
   "stat_bailey_24_twice",
   "myth_quiet_game",
   "myth_same_minutes",
-  "myth_minutes_ceiling"
+  "myth_minutes_ceiling",
+  "myth_losers_only_sit",
+  "stat_slow_game_more_minutes",
+  "myth_minutes_drop_blowout",
+  "stat_haliburton_blowout"
  ]
 }

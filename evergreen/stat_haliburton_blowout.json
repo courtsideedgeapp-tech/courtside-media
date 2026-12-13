@@ -1,0 +1,45 @@
+{
+ "id": "stat_haliburton_blowout",
+ "series": "STAT OF THE WEEK",
+ "why": "Haliburton is a household name, and a 28-point IND blowout is the story fans saw: the star of the winning team sat early.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "HALIBURTON",
+    "PLAYED 21 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "In a 28-point game. He usually plays 30."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 7  -  MIA 110, IND 138",
+   "name": "TYRESE HALIBURTON",
+   "big": "21 MIN",
+   "bigsub": "9 minutes below his usual 30",
+   "lines": [
+    "Usually 30 minutes",
+    "The margin was 28 points"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "When the lead is huge,",
+    "even the star sits."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 HALIBURTON PLAYED 21 MINUTES, and the score tells you why! 📉\n\nOn Dec 7, IND beat MIA 138-110, a 28-point game. Tyrese Haliburton logged 21 minutes when he usually plays 30. ⏱️ Even the star of the winning team watches the end from the bench once a game is decided.\n\nThe takeaway: when the lead is huge, even the star sits. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star do you wish played more in blowouts? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #TyreseHaliburton #Pacers"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "stat_slow_game_more_minutes",
+ "series": "STAT OF THE WEEK",
+ "why": "Tatum and White are Celtics stars; a slow 94-84 game is the mirror of the blowout story: close and low-scoring, so the stars stayed on the floor.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "TATUM",
+    "PLAYED 41 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "A slow 94-84 game. Stars play MORE."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 11  -  SAS 84, BOS 94",
+   "name": "DERRICK WHITE",
+   "big": "36 MIN",
+   "bigsub": "usually plays 30",
+   "lines": [
+    "Tatum: 41 minutes",
+    "Only 178 total points scored"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Close, low-scoring games",
+    "keep the stars on the floor."
+   ]
+  }
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 TATUM PLAYED 41 MINUTES in a slow, grinding game! ⏱️\n\nOn Dec 11, BOS beat SAS 94-84, only 178 total points, a 10-point game. Jayson Tatum logged 41 minutes and Derrick White logged 36 (he usually plays 30). 🔥 Blowouts send stars to the bench early. Close, slow games do the opposite.\n\nThe takeaway: close, low-scoring games keep the stars on the floor. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDo you check the pace of a game before the minutes? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #JaysonTatum #DerrickWhite #Celtics"
+}
