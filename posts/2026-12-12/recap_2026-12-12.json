@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-12",
+ "hits": 2,
+ "n": 3,
+ "picks": [
+  {
+   "name": "Jalen Suggs",
+   "market": "REB + AST",
+   "side": "OVER",
+   "line": 7.5,
+   "final": 9,
+   "mins": 27,
+   "usual": 28,
+   "hit": true,
+   "team": "ORL"
+  },
+  {
+   "name": "Jarrett Allen",
+   "market": "REB",
+   "side": "UNDER",
+   "line": 9.5,
+   "final": 3,
+   "mins": 24,
+   "usual": 28,
+   "hit": true,
+   "team": "CLE"
+  },
+  {
+   "name": "Lauri Markkanen",
+   "market": "REB + AST",
+   "side": "OVER",
+   "line": 7.5,
+   "final": 6,
+   "mins": 23,
+   "usual": 31,
+   "hit": false,
+   "team": "UTA"
+  }
+ ],
+ "season": [
+  95,
+  47
+ ],
+ "week": [
+  11,
+  1
+ ],
+ "insight": {
+  "kind": "blowout",
+  "margin": 33,
+  "winner": [
+   "MEM",
+   136
+  ],
+  "loser": [
+   "MIL",
+   103
+  ],
+  "player": "Cormac Ryan",
+  "mins": 5,
+  "usual": 25,
+  "game": "MIL @ MEM"
+ }
+}
