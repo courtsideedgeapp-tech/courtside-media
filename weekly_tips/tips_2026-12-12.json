@@ -1,0 +1,17 @@
+{
+ "id": "tips_2026-12-12",
+ "series": "SELECTION TIPS",
+ "why": "Durant, Maxey and Harden are household names; stars sitting out a blowout 4th is a story fans already know, and it is the first thing to check before trusting a season average.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {"kind": "hook", "dur": 3.4, "lines": ["DURANT 25 MIN", "NOT HIS 34"], "colors": ["INK", "GOLD"], "size": 170, "sub": "10 stars. 8 blowouts. Same pattern."},
+  {"kind": "rows", "dur": 6.0, "kick": "20+ POINT BLOWOUTS, MINUTES PLAYED", "rows": [
+    ["MAXEY", "PHI lost by 38 - usually 36", "26", "MIN"],
+    ["DURANT", "same game - usually 34", "25", "MIN"],
+    ["HARDEN", "CLE lost by 50 - usually 34", "26", "MIN"]]},
+  {"kind": "text", "dur": 4.4, "head": "WHAT TO CHECK", "lines": ["1. The spread and game script", "2. Minutes trend, last 5 games", "3. Blowout risk flag in the app"]},
+  {"kind": "text", "dur": 3.6, "head": "THE TAKEAWAY", "lines": ["10 stars flagged in 20+ pt games", "played 7-11 min under usual.", "Check the game script first."]}
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 SELECTION TIPS: Durant played 25 minutes, not his usual 34. 😮\n\nIn 8 games decided by 20+ points since Nov 15, 10 stars our data flagged all played fewer minutes than usual: between 7 and 11 fewer (9 on average). Tyrese Maxey 26 (usually 36) and Kevin Durant 25 (usually 34) in a 38-point game. James Harden 26 (usually 34) in a 50-point game. ⏱️\n\nWHAT TO CHECK before trusting a season average:\n1️⃣ The spread and game script\n2️⃣ Minutes trend over the last 5 games\n3️⃣ The Blowout risk flag\n\nThe takeaway: a big gap on the scoreboard shortens a star's night. Check the game script first. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star do you think sits earliest in a blowout? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #KevinDurant #TyreseMaxey"
+}
