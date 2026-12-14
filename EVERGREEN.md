@@ -107,3 +107,6 @@ The Instagram account has 1 follower and almost every Reel gets under 5 views wi
 
 ## Growth note Dec 12
 Low-scoring games are the missing mirror of the blowout story: BOS played a 178-total-point game on 12-11 and Derrick White logged 36 min (usually 30), Paul George 37 (usually 31). Next top-up: one stat video "slow game, stars play MORE" with those numbers (both are in stars.json-class names; confirm George in stars.json first). Blowout winner for 12-10 MIA/CLE is inconsistent between notes; verify in record.json before using.
+
+## Growth note Dec 13
+Followers 1 -> 2 (first gain in 12 days). Same pattern: star + number myths/stats 7-24 views, recaps and lists 0-2. 12-13 recap (MEM 136, MIL 103, game-level line) got 0 views at the time of the check; too early to judge. Pending queue re-dated to 12-14..12-18 (myth am + star stat pm, howto last) because 12-11 and 12-12 slots were still unposted. Next top-up: DEN 137, UTA 123 on 12-12 (Markkanen 23 min vs 31 usual in a 14-pt game, "even a mid-sized margin trims a starter"), confirm Markkanen is in stars.json first.
