@@ -186,8 +186,12 @@
    "cover": "evergreen/stat_bailey_24_twice_cover.jpg",
    "caption": "evergreen/stat_bailey_24_twice.txt",
    "slot": "pm",
-   "status": "pending",
-   "media_id": null
+   "status": "posted",
+   "media_id": "18128271931723137",
+   "youtube_post_id": 21425,
+   "tiktok_post_id": null,
+   "tiktok_note": "not posted: get_tiktok_creator_info can_post=false: TikTok has blocked this account from posting through apps (2026-12-13)",
+   "youtube_note": "Windsor daily limit (1 upload/day) hit; queued via ScheduleNChill post 21425, auto-publishes ~2026-12-14 03:07 ET"
   },
   {
    "date": "2026-12-14",
