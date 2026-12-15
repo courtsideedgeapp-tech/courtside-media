@@ -110,3 +110,6 @@ Low-scoring games are the missing mirror of the blowout story: BOS played a 178-
 
 ## Growth note Dec 13
 Followers 1 -> 2 (first gain in 12 days). Same pattern: star + number myths/stats 7-24 views, recaps and lists 0-2. 12-13 recap (MEM 136, MIL 103, game-level line) got 0 views at the time of the check; too early to judge. Pending queue re-dated to 12-14..12-18 (myth am + star stat pm, howto last) because 12-11 and 12-12 slots were still unposted. Next top-up: DEN 137, UTA 123 on 12-12 (Markkanen 23 min vs 31 usual in a 14-pt game, "even a mid-sized margin trims a starter"), confirm Markkanen is in stars.json first.
+
+## Growth note Dec 14
+Windsor Instagram reads are paused until 2 of the 3 connected Windsor accounts are removed or the plan is upgraded; growth runs cannot measure or reply to comments until then. Next top-up idea: 12-13 LAC @ SAS overtime (LAC 106, SAS 111): Tobias Harris 15 min (usually 26), Kris Dunn 14 (usually 24), Brook Lopez 0 pts in 27 min (avg 13.1). Check stars.json before naming; Derrick White 36 min vs 30 usual (BOS) is the safer star example.
