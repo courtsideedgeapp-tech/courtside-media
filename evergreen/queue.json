@@ -177,9 +177,13 @@
       "mp4": "evergreen/stat_close_game_minutes.mp4",
       "cover": "evergreen/stat_close_game_minutes_cover.jpg",
       "caption": "evergreen/stat_close_game_minutes.txt",
-      "status": "pending",
-      "media_id": null,
-      "slot": "pm"
+      "status": "posted",
+      "media_id": "18045387995838514",
+      "slot": "pm",
+      "tiktok_post_id": null,
+      "tiktok_note": "Not posted: get_tiktok_creator_info can_post=false: 'TikTok has blocked this account from posting through apps. Open the TikTok app to see why. Trying again will not help until TikTok lifts the block.'",
+      "youtube_post_id": "23041",
+      "youtube_note": "Windsor upload hit 1/day limit; ScheduleNChill post 23041 (acct 373) queued, auto-publishes ~2026-12-16 03:14 America/Toronto"
     },
     {
       "date": "2026-12-13",
