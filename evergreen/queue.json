@@ -264,8 +264,11 @@
       "cover": "evergreen/myth_losers_only_sit_cover.jpg",
       "caption": "evergreen/myth_losers_only_sit.txt",
       "slot": "am",
-      "status": "pending",
-      "media_id": null
+      "status": "posted",
+      "media_id": "17921376657514276",
+      "tiktok_post_id": null,
+      "youtube_post_id": "bHbFw8c6wME",
+      "tiktok_error": "get_tiktok_creator_info can_post=false: TikTok has blocked this account from posting through apps. Open the TikTok app to see why. Trying again will not help until TikTok lifts the block."
     },
     {
       "date": "2026-12-17",
