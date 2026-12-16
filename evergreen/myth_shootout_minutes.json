@@ -1,0 +1,45 @@
+{
+ "id": "myth_shootout_minutes",
+ "series": "PROP MYTHS",
+ "why": "Trae Young is a household name and a 147-119 shootout looks like a game where everyone plays big minutes; the twist is he sat at 26.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "TRAE YOUNG",
+    "PLAYED 26 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "MYTH: shootouts keep stars on the floor"
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 15  -  HOU 147, WAS 119",
+   "name": "TRAE YOUNG",
+   "big": "26 MIN",
+   "bigsub": "usually 36, in a 266-point game",
+   "lines": [
+    "Lots of points, but a 28-point margin",
+    "Pace did not keep him on the floor"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Points don't save minutes.",
+    "The margin decides them."
+   ]
+  }
+ ],
+ "caption": "🏀 TRAE YOUNG PLAYED 26 MINUTES in a 266-point shootout! 🤯\n\nMYTH BUSTED: \"High-scoring games keep stars on the floor.\" On Nov 15, HOU beat WAS 147-119, 266 total points. Trae Young logged 26 minutes (he usually plays 36). ⏱️ Fast and high-scoring is not the same as close.\n\nThe takeaway: points don't save minutes, the margin decides them. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWould you have guessed a shootout cuts a star's night short? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #TraeYoung #Wizards",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}

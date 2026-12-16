@@ -1,0 +1,45 @@
+{
+ "id": "stat_embiid_25_twice",
+ "series": "STAT OF THE WEEK",
+ "why": "Embiid is one of the most talked-about stars; he played 25 minutes in both a 19-point win and a 24-point loss, so the blowout, not the result, set his minutes.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "EMBIID",
+    "PLAYED 25 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "Twice. One win, one loss."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 2 + NOV 6  -  PHI",
+   "name": "JOEL EMBIID",
+   "big": "25 MIN",
+   "bigsub": "both nights (usually 35 and 33)",
+   "lines": [
+    "Nov 2: PHI 126, CHI 107 (won by 19)",
+    "Nov 6: PHI 95, CLE 119 (lost by 24)"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Win or lose, a decided game",
+    "trims a star's minutes."
+   ]
+  }
+ ],
+ "caption": "🏀 EMBIID PLAYED 25 MINUTES... in a win AND in a loss! 👀\n\nOn Nov 2, PHI beat CHI 126-107 and Joel Embiid logged 25 minutes (usually 35). On Nov 6, PHI lost 119-95 at CLE and he logged 25 again (usually 33). ⏱️ Different results, same short night: the margin did the work, not the result.\n\nThe takeaway: win or lose, a decided game trims a star's minutes. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDo you check the margin before the minutes? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #JoelEmbiid #Sixers",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}
