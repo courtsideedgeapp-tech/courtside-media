@@ -295,8 +295,11 @@
       "cover": "evergreen/myth_minutes_drop_blowout_cover.jpg",
       "caption": "evergreen/myth_minutes_drop_blowout.txt",
       "slot": "am",
-      "status": "pending",
-      "media_id": null
+      "status": "posted",
+      "media_id": "18115139303237450",
+      "tiktok_post_id": null,
+      "tiktok_note": "can_post false: TikTok has blocked this account from posting through apps. Open the TikTok app to see why. Trying again will not help until TikTok lifts the block.",
+      "youtube_post_id": "5gWPrDRV-bU"
     },
     {
       "date": "2026-12-18",
