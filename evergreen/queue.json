@@ -283,8 +283,10 @@
       "cover": "evergreen/stat_slow_game_more_minutes_cover.jpg",
       "caption": "evergreen/stat_slow_game_more_minutes.txt",
       "slot": "pm",
-      "status": "pending",
-      "media_id": null
+      "status": "posted",
+      "media_id": "18151508425572749",
+      "tiktok_post_id": "7720429764036627719",
+      "youtube_post_id": "snc:25603 (queued, auto-publishes ~2026-12-18 03:19 ET; Windsor YT 1/day limit hit)"
     },
     {
       "date": "2026-12-17",
