@@ -225,9 +225,11 @@
       "mp4": "evergreen/howto_minutes_vs_points.mp4",
       "cover": "evergreen/howto_minutes_vs_points_cover.jpg",
       "caption": "evergreen/howto_minutes_vs_points.txt",
-      "status": "pending",
-      "media_id": null,
-      "slot": "am"
+      "status": "posted",
+      "media_id": "17925335952461403",
+      "slot": "am",
+      "tiktok_post_id": "25988",
+      "youtube_post_id": "IwTu-ya1jcw"
     },
     {
       "date": "2026-12-14",
