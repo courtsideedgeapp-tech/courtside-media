@@ -1,0 +1,17 @@
+{
+ "id": "tips_2026-12-17",
+ "series": "SELECTION TIPS",
+ "why": "Haliburton is a household name and a star sitting late in a blowout is a story fans already know; it is the first thing to check before trusting a season average.",
+ "endsub": "Comment INVITE for early access.",
+ "slides": [
+  {"kind": "hook", "dur": 3.4, "lines": ["HALIBURTON 19 MIN", "NOT HIS 28"], "colors": ["INK", "GOLD"], "size": 150, "sub": "5 blowouts. 14 players. Same pattern."},
+  {"kind": "rows", "dur": 6.0, "kick": "20+ POINT GAMES, MINUTES UNDER USUAL", "rows": [
+    ["HALIBURTON", "IND won by 23 - usually 28", "19", "MIN"],
+    ["BOS 134, WAS 103", "2 flagged players cut 12 and 21", "-21", "MAX"],
+    ["CHA 109, LAC 86", "4 flagged players cut 8 to 20", "-20", "MAX"]]},
+  {"kind": "text", "dur": 4.4, "head": "WHAT TO CHECK", "lines": ["1. The spread and game script", "2. Minutes trend, last 5 games", "3. Blowout risk flag in the app"]},
+  {"kind": "text", "dur": 3.6, "head": "THE TAKEAWAY", "lines": ["14 players in 20+ pt games ran", "7 to 21 min under usual.", "Check the game script first."]}
+ ],
+ "cover_t": 5.6,
+ "caption": "🏀 SELECTION TIPS: Haliburton played 19 minutes, not his usual 28. 😮\n\nIn the 5 games decided by 20+ points from Dec 13-17, the 14 players our data flagged for minute cuts all ran 7 to 21 minutes under usual (10 on average). Tyrese Haliburton: 19 (usually 28) in Indiana's 23-point win. ⏱️\n\nThe wider sample points the same way: since Nov 20, tracked players in 20+ point games averaged 4.1 minutes under usual (12 players); in games decided by 9 or less they averaged 0.8 over (44 players). Small samples, so treat it as a clue, not a rule. 🔎\n\nWHAT TO CHECK before trusting a season average:\n1️⃣ The spread and game script\n2️⃣ Minutes trend over the last 5 games\n3️⃣ The Blowout risk flag\n\nThe takeaway: a big gap on the scoreboard shortens a night. Check the game script first. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star do you think sits earliest in a blowout? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #TyreseHaliburton #Pacers"
+}
