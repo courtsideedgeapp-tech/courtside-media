@@ -179,9 +179,16 @@
    "tiktok_status": "published",
    "youtube_post": 21317,
    "youtube_status": "queued by ScheduleNChill (Windsor + daily upload limit hit), due 2026-12-14 03:15 ET"
+  },
+  "weekly_tips_2026-12-17": {
+   "instagram": "18400461181161049",
+   "tiktok_status": "blocked: TikTok blocks this account from posting through apps (can_post false), not posted",
+   "youtube_post": 28272,
+   "youtube_status": "ScheduleNChill fallback (Windsor daily upload limit hit); media 28533"
   }
  },
  "weekly_tips": [
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-17"
  ]
 }
