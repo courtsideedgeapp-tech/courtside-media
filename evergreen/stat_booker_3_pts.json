@@ -1,0 +1,45 @@
+{
+ "id": "stat_booker_3_pts",
+ "series": "STAT OF THE WEEK",
+ "why": "Devin Booker is a scoring star; 3 points in 34 full minutes against an average of 29 is the most surprising number in the data and shows minutes do not guarantee points.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "BOOKER",
+    "SCORED 3 PTS"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "In 34 minutes. He averages 29.0."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "OCT 26  -  OKC 125, PHX 114",
+   "name": "DEVIN BOOKER",
+   "big": "3 PTS",
+   "bigsub": "in 34 min (averages 29.0)",
+   "lines": [
+    "A full night on the floor",
+    "The minutes were there, the points were not"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Full minutes don't promise points.",
+    "Even a star can have a night like this."
+   ]
+  }
+ ],
+ "caption": "🏀 DEVIN BOOKER SCORED 3 POINTS in 34 MINUTES (he averages 29.0)! 😳\n\nOn Oct 26, OKC beat PHX 125-114. Booker was on the floor for 34 minutes and finished with 3 points. ⏱️ Playing time gave him the chance; the points just did not come.\n\nThe takeaway: full minutes don't promise points, and even a star can have a night like this. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhat's the worst night you've seen from a star who played big minutes? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #DevinBooker #Suns",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}

@@ -1,0 +1,45 @@
+{
+ "id": "myth_lineup_minutes",
+ "series": "PROP MYTHS",
+ "why": "Derrick White is a known Celtics guard; playing 36 minutes (usually 30) and scoring 22 (averages 13.2) with two teammates listed out is a story fans can follow.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "DERRICK WHITE",
+    "PLAYED 36 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "MYTH: minutes never change"
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 13  -  BOS",
+   "name": "DERRICK WHITE",
+   "big": "36 MIN",
+   "bigsub": "usually plays 30",
+   "lines": [
+    "He scored 22 (averages 13.2)",
+    "Two teammates were listed out"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Check who is on the floor.",
+    "Minutes follow the lineup."
+   ]
+  }
+ ],
+ "caption": "🏀 DERRICK WHITE PLAYED 36 MINUTES (usually 30) and scored 22! 🔥\n\nMYTH BUSTED: \"A player's minutes are always the same.\" On Dec 13, with two Celtics teammates listed out, White logged 36 minutes (usually 30) and scored 22 (he averages 13.2). ⏱️ When the lineup changes, the minutes change with it.\n\nThe takeaway: check who is on the floor, because minutes follow the lineup. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDo you check the injury report before you check the minutes? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #PropMyths #DerrickWhite #Celtics",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}

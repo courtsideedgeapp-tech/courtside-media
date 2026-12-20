@@ -1,0 +1,45 @@
+{
+ "id": "stat_davis_quiet_night",
+ "series": "STAT OF THE WEEK",
+ "why": "Anthony Davis is a household name; a 12-point night on a full 32 minutes in a 186-point grind is a story fans noticed and a clean minutes-vs-production lesson.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "ANTHONY DAVIS",
+    "SCORED 12 PTS"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "In 32 minutes. He averages 24.6."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 12  -  CHA 96, WAS 90",
+   "name": "ANTHONY DAVIS",
+   "big": "12 PTS",
+   "bigsub": "in 32 min (averages 24.6)",
+   "lines": [
+    "Only 186 total points in the game",
+    "Low-scoring games mean fewer shots"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Minutes are the chance.",
+    "A slow game shrinks the points."
+   ]
+  }
+ ],
+ "caption": "🏀 ANTHONY DAVIS SCORED 12 POINTS in 32 MINUTES (he averages 24.6)! 👀\n\nOn Dec 12, CHA beat WAS 96-90, just 186 total points. Davis played a full 32 minutes but finished with 12. ⏱️ Slow, low-scoring games hand out fewer shots, so even a star on the floor can have a quiet night.\n\nThe takeaway: minutes are the chance; a slow game shrinks the points. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDo you check the pace before you judge a star's night? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #AnthonyDavis",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}

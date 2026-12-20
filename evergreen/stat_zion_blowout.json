@@ -1,0 +1,45 @@
+{
+ "id": "stat_zion_blowout",
+ "series": "STAT OF THE WEEK",
+ "why": "Zion Williamson is one of the most talked-about players in the league; sitting a 21-point win is a story fans recognize.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "ZION",
+    "PLAYED 25 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "In a 21-point win. Usually 33."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 16  -  NOP 115, GSW 94",
+   "name": "ZION WILLIAMSON",
+   "big": "25 MIN",
+   "bigsub": "usually plays 33",
+   "lines": [
+    "NOP won by 21",
+    "The lead did the resting"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "A comfortable lead",
+    "is a star's early exit."
+   ]
+  }
+ ],
+ "caption": "🏀 ZION PLAYED 25 MINUTES in a 21-POINT win (usually 33)! 👀\n\nOn Nov 16, NOP beat GSW 115-94. Zion Williamson logged 25 minutes, 8 fewer than usual. ⏱️ A big lead means the starters sit, and the minutes drop was set by the scoreboard, not the player.\n\nThe takeaway: a comfortable lead is a star's early exit. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star do you wish played the whole 4th? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #ZionWilliamson #Pelicans",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}

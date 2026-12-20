@@ -1,0 +1,45 @@
+{
+ "id": "stat_harden_bam_50",
+ "series": "STAT OF THE WEEK",
+ "why": "Harden and Bam Adebayo are two of the best-known names in the league; a 139-89 game where both sat about 8-11 min under usual is a story fans saw on their feeds.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "HARDEN",
+    "PLAYED 26 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 170,
+   "sub": "A 50-point game. Bam: 23."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "DEC 10  -  MIA 139, CLE 89",
+   "name": "JAMES HARDEN",
+   "big": "26 MIN",
+   "bigsub": "usually plays 34",
+   "lines": [
+    "Bam Adebayo: 23 min (usually 34)",
+    "Decided by 50: both stars sat early"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Win or lose, a 50-point game",
+    "sends both teams' stars to the bench."
+   ]
+  }
+ ],
+ "caption": "🏀 HARDEN PLAYED 26 MINUTES in a 50-POINT game! 😳\n\nOn Dec 10, MIA beat CLE 139-89. James Harden logged 26 minutes (usually 34) and Bam Adebayo logged 23 (usually 34). ⏱️ When a game is decided that early, the stars on BOTH teams get the 4th quarter off.\n\nThe takeaway: win or lose, a 50-point game sends both teams' stars to the bench. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star's early exit surprised you most this season? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #JamesHarden #BamAdebayo #Cavs #MiamiHeat",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}
