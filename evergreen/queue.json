@@ -366,8 +366,12 @@
    "cover": "evergreen/stat_harden_bam_50_cover.jpg",
    "caption": "evergreen/stat_harden_bam_50.txt",
    "slot": "pm",
-   "status": "pending",
-   "media_id": null
+   "status": "posted",
+   "media_id": "18137731327706157",
+   "tiktok_post_id": null,
+   "tiktok_error": "get_tiktok_creator_info can_post=false (2026-12-20 19:11 ET): TikTok has blocked this account from posting through apps. Open the TikTok app to see why. Trying again will not help until TikTok lifts the block.",
+   "youtube_post_id": 28546,
+   "youtube_note": "ScheduleNChill post 28546 queued (shared daily limit); auto-publishes about 2026-12-21 03:21 ET"
   },
   {
    "date": "2026-12-21",
