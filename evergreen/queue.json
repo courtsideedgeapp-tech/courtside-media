@@ -314,8 +314,11 @@
    "cover": "evergreen/stat_haliburton_blowout_cover.jpg",
    "caption": "evergreen/stat_haliburton_blowout.txt",
    "slot": "pm",
-   "status": "pending",
-   "media_id": null
+   "status": "posted",
+   "media_id": "17963256375323562",
+   "tiktok_post_id": null,
+   "tiktok_error": "get_tiktok_creator_info can_post=false (2026-12-21 12:3x ET): TikTok has blocked this account from posting through apps. Open the TikTok app to see why. Trying again will not help until TikTok lifts the block.",
+   "youtube_post_id": "JJ6a2xPbMB0"
   },
   {
    "date": "2026-12-19",
