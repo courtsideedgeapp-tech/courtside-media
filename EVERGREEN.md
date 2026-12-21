@@ -113,3 +113,6 @@ Followers 1 -> 2 (first gain in 12 days). Same pattern: star + number myths/stat
 
 ## Growth note Dec 14
 Windsor Instagram reads are paused until 2 of the 3 connected Windsor accounts are removed or the plan is upgraded; growth runs cannot measure or reply to comments until then. Next top-up idea: 12-13 LAC @ SAS overtime (LAC 106, SAS 111): Tobias Harris 15 min (usually 26), Kris Dunn 14 (usually 24), Brook Lopez 0 pts in 27 min (avg 13.1). Check stars.json before naming; Derrick White 36 min vs 30 usual (BOS) is the safer star example.
+
+## Growth note Dec 20
+No prop wording in hashtags: never use #PropMyths (replaced with #NBAMinutes in pending captions Dec 20). Next top-up idea, from the Dec 19 final box: Cooper Flagg 48 pts in 33 min (DAL 128, CHI 107), a huge night without huge minutes. Re-check numbers before use.
