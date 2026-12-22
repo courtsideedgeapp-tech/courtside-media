@@ -357,8 +357,11 @@
    "cover": "evergreen/myth_shootout_minutes_cover.jpg",
    "caption": "evergreen/myth_shootout_minutes.txt",
    "slot": "am",
-   "status": "pending",
-   "media_id": null
+   "status": "posted",
+   "media_id": "17964450648267804",
+   "tiktok_post_id": null,
+   "youtube_post_id": "xY05tt3vRwk",
+   "tiktok_note": "not posted: get_tiktok_creator_info can_post false: \"TikTok has blocked this account from posting through apps. Open the TikTok app to see why. Trying again will not help until TikTok lifts the block.\""
   },
   {
    "date": "2026-12-20",
