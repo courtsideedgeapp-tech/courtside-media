@@ -397,8 +397,12 @@
    "cover": "evergreen/stat_davis_quiet_night_cover.jpg",
    "caption": "evergreen/stat_davis_quiet_night.txt",
    "slot": "pm",
-   "status": "pending",
-   "media_id": null
+   "status": "posted",
+   "media_id": "18121528781329309",
+   "tiktok_post_id": null,
+   "tiktok_note": "not posted: get_tiktok_creator_info can_post=false: TikTok has blocked this account from posting through apps. Open the TikTok app to see why. Trying again will not help until TikTok lifts the block.",
+   "youtube_post_id": "30019",
+   "youtube_note": "Windsor upload_video hit 1/day limit; ScheduleNChill post 30019 queued, auto-publishes ~2026-12-22 03:24 ET (YouTube daily upload limit)"
   },
   {
    "date": "2026-12-22",
