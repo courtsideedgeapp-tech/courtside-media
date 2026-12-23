@@ -1,0 +1,61 @@
+{
+ "id": "myth_vets_early_exit",
+ "series": "MINUTES MYTHS",
+ "why": "Damian Lillard and De'Aaron Fox are well-known guards; a 22-point win trimming both shows even veterans get the early exit.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "LILLARD PLAYED 20 MIN",
+    "USUALLY 31"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: veterans always finish the game"
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE FACT",
+   "lines": [
+    "When the lead is big,",
+    "experience goes to the bench too."
+   ]
+  },
+  {
+   "kind": "rows",
+   "dur": 5.4,
+   "kick": "NOV 7  -  SAS 125, POR 103",
+   "rows": [
+    [
+     "DAMIAN LILLARD",
+     "usually plays 31 min",
+     "20",
+     "MIN PLAYED"
+    ],
+    [
+     "DE'AARON FOX",
+     "usually plays 30 min",
+     "22",
+     "MIN PLAYED"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "A 22-point lead trims veterans",
+    "just like everyone else."
+   ]
+  }
+ ],
+ "caption": "🏀 DAMIAN LILLARD PLAYED 20 MINUTES (usually 31) in a 22-point game! 😮\n\nMYTH BUSTED: \"Veterans always finish the game.\" On Nov 7, SAS beat POR 125-103. Lillard logged 20 minutes and De'Aaron Fox logged 22 (usually 30). ⏱️ Once a game is decided, even the veterans get the bench.\n\nThe takeaway: a 22-point lead trims veterans just like everyone else. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDo you think veterans should play through garbage time?  👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #NBAMinutes #DamianLillard #DeAaronFox",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 9.0
+}

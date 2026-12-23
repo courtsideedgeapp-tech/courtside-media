@@ -1,0 +1,61 @@
+{
+ "id": "myth_overtime_minutes",
+ "series": "MINUTES MYTHS",
+ "why": "Tatum's 42-minute overtime win and Davis's 44-minute night are games fans remember; overtime pushes stars far past their usual load.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "TATUM PLAYED 42 MIN",
+    "USUALLY 33"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: overtime is a short bonus"
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE FACT",
+   "lines": [
+    "Extra periods are extra minutes,",
+    "and stars take most of them."
+   ]
+  },
+  {
+   "kind": "rows",
+   "dur": 5.4,
+   "kick": "TWO OVERTIME GAMES",
+   "rows": [
+    [
+     "JAYSON TATUM",
+     "Oct 27, BOS 125, BKN 124",
+     "42",
+     "MIN (USUALLY 33)"
+    ],
+    [
+     "ANTHONY DAVIS",
+     "Nov 12, DET 144, WAS 140",
+     "44",
+     "MIN (USUALLY 33)"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Overtime is where a star's",
+    "usual minutes stop being a ceiling."
+   ]
+  }
+ ],
+ "caption": "🏀 JAYSON TATUM PLAYED 42 MINUTES (usually 33) in an overtime game! ⏱️🔥\n\nMYTH BUSTED: \"Overtime is just a short bonus.\" On Oct 27, BOS edged BKN 125-124 in OT and Tatum logged 42 minutes. On Nov 12, Anthony Davis played 44 (usually 33) as DET beat WAS 144-140 in OT. 😮 Extra periods mean extra minutes for the stars.\n\nThe takeaway: overtime is where a star's usual minutes stop being a ceiling. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star would you ride the longest in overtime? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #NBAMinutes #JaysonTatum #AnthonyDavis #Overtime",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 9.0
+}

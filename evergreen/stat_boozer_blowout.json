@@ -1,0 +1,45 @@
+{
+ "id": "stat_boozer_blowout",
+ "series": "STAT OF THE WEEK",
+ "why": "Cameron Boozer is one of the most hyped rookies; fans want to know how his minutes look in a blowout win.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "BOOZER",
+    "PLAYED 25 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "In a 31-point win. Usually 32."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 13  -  MEM 142, NOP 111",
+   "name": "CAMERON BOOZER",
+   "big": "25 MIN",
+   "bigsub": "usually plays 32",
+   "lines": [
+    "MEM won by 31",
+    "The lead did the resting"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "A big lead trims even a hyped rookie's night.",
+    "Minutes follow the scoreboard."
+   ]
+  }
+ ],
+ "caption": "🏀 CAMERON BOOZER PLAYED 25 MINUTES in a 31-POINT win (usually 32)! 👀\n\nOn Nov 13, MEM beat NOP 142-111. The rookie logged 25 minutes, 7 fewer than usual. ⏱️ When the lead is huge, the minutes drop is set by the scoreboard, not the player.\n\nThe takeaway: a big lead trims even a hyped rookie's night. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWould you have kept Boozer out there for the whole 4th? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #CameronBoozer #Grizzlies",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}

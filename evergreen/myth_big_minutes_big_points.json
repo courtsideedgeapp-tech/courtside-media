@@ -1,0 +1,61 @@
+{
+ "id": "myth_big_minutes_big_points",
+ "series": "MINUTES MYTHS",
+ "why": "Durant and Towns are household names; a quiet night despite a full workload is a story fans have seen (stars on a slow scoring night).",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "DURANT PLAYED 33 MIN",
+    "SCORED JUST 12"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "MYTH: more minutes = more points"
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE FACT",
+   "lines": [
+    "Minutes give a star a chance.",
+    "They don't write the box score."
+   ]
+  },
+  {
+   "kind": "rows",
+   "dur": 5.4,
+   "kick": "NOV 2  -  TWO STARS, ONE QUIET NIGHT",
+   "rows": [
+    [
+     "KEVIN DURANT",
+     "33 min, avg 22.0 pts",
+     "12",
+     "PTS"
+    ],
+    [
+     "KARL-ANTHONY TOWNS",
+     "35 min, avg 21.8 pts",
+     "11",
+     "PTS"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Full minutes are a starting point.",
+    "One night can look nothing like the average."
+   ]
+  }
+ ],
+ "caption": "🏀 KEVIN DURANT PLAYED 33 MINUTES and scored just 12! 😮\n\nMYTH BUSTED: \"More minutes means more points.\" On Nov 2, Durant logged 33 minutes (avg 22.0 points) and scored 12 as HOU beat BOS 109-93. Same night, Karl-Anthony Towns played 35 minutes (avg 21.8 points) and scored 11 in NYK's 103-90 win over BKN. ⏱️ Big workloads, quiet scoring.\n\nThe takeaway: full minutes are a starting point, not a result. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich star do you trust on a quiet night? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #NBAMinutes #KevinDurant #KarlAnthonyTowns",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 9.0
+}

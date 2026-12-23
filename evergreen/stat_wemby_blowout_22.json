@@ -1,0 +1,45 @@
+{
+ "id": "stat_wemby_blowout_22",
+ "series": "STAT OF THE WEEK",
+ "why": "Victor Wembanyama is the most talked-about big man in the league; fans want to see how a 22-point win trims even him.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "WEMBANYAMA",
+    "PLAYED 24 MIN"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "In a 22-point win. Usually 33."
+  },
+  {
+   "kind": "stat",
+   "dur": 5.4,
+   "kick": "NOV 2  -  UTA 97, SAS 119",
+   "name": "VICTOR WEMBANYAMA",
+   "big": "24 MIN",
+   "bigsub": "usually plays 33",
+   "lines": [
+    "SAS won by 22",
+    "The lead did the resting"
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "A comfortable lead is a star's early exit.",
+    "Even the biggest names sit."
+   ]
+  }
+ ],
+ "caption": "🏀 WEMBANYAMA PLAYED 24 MINUTES in a 22-POINT win (usually 33)! 👀\n\nOn Nov 2, SAS beat UTA 119-97. Victor Wembanyama logged 24 minutes, 9 fewer than usual. ⏱️ A decided game sends even the biggest stars to the bench early.\n\nThe takeaway: a comfortable lead is a star's early exit. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWould you rest Wemby in the 4th of a 22-point game? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #StatOfTheWeek #VictorWembanyama #Spurs",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.6
+}
