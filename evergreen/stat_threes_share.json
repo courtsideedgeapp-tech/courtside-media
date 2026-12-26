@@ -1,0 +1,59 @@
+{
+ "id": "stat_threes_share",
+ "series": "STAT OF THE WEEK",
+ "why": "Team shot diet is a talking point; 3-point share is on the Team totals page.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "TRAIL BLAZERS",
+    "50% THREES"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Fewest: Pelicans 35%."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "MOST 3-POINT HEAVY TEAMS",
+   "rows": [
+    [
+     "TRAIL BLAZERS",
+     "50.1% of shots",
+     "50%",
+     "FROM THREE"
+    ],
+    [
+     "HORNETS",
+     "49.7% of shots",
+     "50%",
+     "FROM THREE"
+    ],
+    [
+     "NETS",
+     "49.5% of shots",
+     "50%",
+     "FROM THREE"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Pelicans shoot just 35% from deep.",
+    "More threes = bigger swings",
+    "from one night to the next."
+   ]
+  }
+ ],
+ "caption": "🎯 TRAIL BLAZERS TAKE 50% OF THEIR SHOTS FROM THREE\n\nMost 3-heavy teams: Trail Blazers 50.1%, Hornets 49.7%, Nets 49.5%. The other end: Pelicans at just 34.9%.\n\nThe takeaway: a team that lives on threes has a wider range of outcomes game to game. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nTeam that shoots too many or too few threes? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #ThreePointers #NBATeams",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

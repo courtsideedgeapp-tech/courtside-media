@@ -1,0 +1,59 @@
+{
+ "id": "stat_rebound_chances",
+ "series": "STAR WATCH",
+ "why": "Rebound chances show who is actually near the ball; stars named are well known.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "SABONIS",
+    "22.2 CHANCES"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Rebound chances per game."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "MOST REBOUND CHANCES (STARS)",
+   "rows": [
+    [
+     "DOMANTAS SABONIS",
+     "SAC",
+     "22.2",
+     "12.9 REBOUNDS"
+    ],
+    [
+     "VICTOR WEMBANYAMA",
+     "SAS",
+     "21.7",
+     "12.5 REBOUNDS"
+    ],
+    [
+     "KARL-ANTHONY TOWNS",
+     "NYK",
+     "20.9",
+     "13.4 REBOUNDS"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Chances come before boards.",
+    "Check both numbers",
+    "to see who is being fed."
+   ]
+  }
+ ],
+ "caption": "🏀 DOMANTAS SABONIS GETS 22.2 REBOUND CHANCES A GAME\n\nA rebound chance is a board within reach. Domantas Sabonis 22.2 (12.9 grabbed), Victor Wembanyama 21.7 (12.5), Karl-Anthony Towns 20.9 (13.4).\n\nThe takeaway: chances tell you who is positioned for boards, totals tell you who finishes them. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nBest rebounder in the league? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Rebounds #BigMen",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

@@ -1,0 +1,59 @@
+{
+ "id": "stat_net_rating",
+ "series": "STAT OF THE WEEK",
+ "why": "Net rating is the cleanest team-strength number; top teams are well known.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "CELTICS",
+    "NET +10.3"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Best in the NBA right now."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "BEST NET RATINGS",
+   "rows": [
+    [
+     "CELTICS",
+     "113.8 off / 103.5 def",
+     "+10.3",
+     "NET RATING"
+    ],
+    [
+     "ROCKETS",
+     "118.2 off / 109.0 def",
+     "+9.2",
+     "NET RATING"
+    ],
+    [
+     "SPURS",
+     "113.1 off / 104.1 def",
+     "+9.0",
+     "NET RATING"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Worst: Kings at -11.7.",
+    "Points scored minus points allowed",
+    "per 100 possessions."
+   ]
+  }
+ ],
+ "caption": "📈 CELTICS HAVE THE BEST NET RATING IN THE NBA: +10.3\n\nNet rating = points scored minus points allowed per 100 possessions. Celtics +10.3, Rockets +9.2, Spurs +9.0. At the other end: Kings at -11.7.\n\nThe takeaway: net rating beats the standings for reading how good a team really is. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich team on this list surprises you most? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #NetRating #NBATeams",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

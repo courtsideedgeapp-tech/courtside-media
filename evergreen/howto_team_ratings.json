@@ -1,0 +1,59 @@
+{
+ "id": "howto_team_ratings",
+ "series": "HOW TO",
+ "why": "Teaches the three team numbers in the app's Team totals page, with real examples.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "3 NUMBERS TO CHECK",
+    "BEFORE ANY GAME"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Pace. Offense. Defense."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "HOW TO READ A TEAM IN 10 SECONDS",
+   "rows": [
+    [
+     "PACE",
+     "possessions per 48",
+     "100.0",
+     "ROCKETS"
+    ],
+    [
+     "OFF RTG",
+     "points per 100 possessions",
+     "118.2",
+     "ROCKETS (BEST)"
+    ],
+    [
+     "DEF RTG",
+     "points allowed per 100",
+     "117.6",
+     "BUCKS (WORST)"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Fast + weak defense = more shots.",
+    "Slow + great defense = fewer.",
+    "Check all three, every time."
+   ]
+  }
+ ],
+ "caption": "🧠 3 NUMBERS TO CHECK BEFORE ANY GAME\n\n1) Pace: possessions per 48 min. 2) Off rating: points scored per 100 possessions (Rockets lead at 118.2). 3) Def rating: points allowed per 100 (Bucks allow the most at 117.6). All three are on the Team totals page.\n\nThe takeaway: a game's script starts with team numbers, not just player numbers. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich number do you check first? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #HowTo #NBA101",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

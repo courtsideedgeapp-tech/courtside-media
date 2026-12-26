@@ -1,0 +1,59 @@
+{
+ "id": "stat_transition_paradox",
+ "series": "STAT OF THE WEEK",
+ "why": "Surprising: the team that runs most is the least efficient doing it.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "HEAT",
+    "RUN THE MOST"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "...and score the least doing it."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "FAST BREAK, BY THE NUMBERS",
+   "rows": [
+    [
+     "HEAT",
+     "run most often",
+     "23%",
+     "OF PLAYS IN TRANSITION"
+    ],
+    [
+     "HEAT",
+     "points per possession",
+     "1.00",
+     "LOWEST IN THE NBA"
+    ],
+    [
+     "ROCKETS",
+     "points per possession",
+     "1.24",
+     "HIGHEST IN THE NBA"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Running a lot is not the same",
+    "as running well.",
+    "Check frequency AND efficiency."
+   ]
+  }
+ ],
+ "caption": "🏃 HEAT RUN MORE THAN ANY TEAM... AND SCORE LESS THAN ANY TEAM WHEN THEY DO\n\nHeat play 23% of their possessions in transition (most in the NBA) but average just 1.00 points per possession there (lowest). The Rockets lead at 1.24.\n\nThe takeaway: how often a team does something and how well it does it are two different questions. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDoes your team run too much? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Transition #FastBreak",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

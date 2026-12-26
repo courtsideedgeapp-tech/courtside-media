@@ -1,0 +1,59 @@
+{
+ "id": "quiz_fastest_team",
+ "series": "GUESS THE STAT",
+ "why": "Quiz format: fans argue about the fastest team; pace from the live Team totals page.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "FASTEST",
+    "TEAM IN THE NBA?"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Guess before the reveal."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "THE 3 FASTEST TEAMS (PACE)",
+   "rows": [
+    [
+     "BULLS",
+     "CHI - fastest",
+     "104.3",
+     "POSSESSIONS / 48"
+    ],
+    [
+     "HEAT",
+     "MIA",
+     "104.2",
+     "POSSESSIONS / 48"
+    ],
+    [
+     "PELICANS",
+     "NOP",
+     "103.9",
+     "POSSESSIONS / 48"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Slowest team: Hornets at 97.0.",
+    "That is 7.3 more possessions",
+    "a game for the fastest team."
+   ]
+  }
+ ],
+ "caption": "🏀 WHO'S THE FASTEST TEAM IN THE NBA? ⚡\n\nThe Bulls play at 104.3 possessions per 48 minutes, then the Heat (104.2) and Pelicans (103.9). The slowest? Hornets at 97.0. That's 7.3 extra possessions a night for the fast teams.\n\nThe takeaway: pace decides how many chances a game has, so check it before you judge a stat line. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDid you guess right? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Pace #NBATrivia",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

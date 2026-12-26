@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Non-minutes evergreen pillars built from the LIVE app data (no numbers typed by hand).
+Usage: python3 -I studio/pillars.py DATA_DIR OUT_DIR [pillar ...]   (DATA_DIR holds board.json, tracking.json, players.json)
+Writes evergreen/<id>.json specs (render with studio/series.py spec). Prints the ids written.
+Data source: https://courtsideedgeapp-tech.github.io/data/{board,tracking,players,record}.json  (mirror of the live app)."""
+import json, sys, os
+D, OUT = sys.argv[1], sys.argv[2]
+want = sys.argv[3:]
+B = json.load(open(f"{D}/board.json")); TR = json.load(open(f"{D}/tracking.json"))
+STARS = set(json.load(open(os.path.join(os.path.dirname(__file__), "..", "evergreen", "stars.json")))["players"])
+T = {k: v["c"] for k, v in B["teams"].items() if v.get("c") and v["c"].get("g", 0) >= 20}
+NAME = dict(ATL="Hawks", BKN="Nets", BOS="Celtics", CHA="Hornets", CHI="Bulls", CLE="Cavaliers", DAL="Mavericks", DEN="Nuggets", DET="Pistons", GSW="Warriors", HOU="Rockets", IND="Pacers", LAC="Clippers", LAL="Lakers", MEM="Grizzlies", MIA="Heat", MIL="Bucks", MIN="Timberwolves", NOP="Pelicans", NYK="Knicks", OKC="Thunder", ORL="Magic", PHI="76ers", PHX="Suns", POR="Trail Blazers", SAC="Kings", SAS="Spurs", TOR="Raptors", UTA="Jazz", WAS="Wizards")
+TAGS = "#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball"
+INV = "🔑 Invite-only beta (free app): comment INVITE and we'll send you one."
+DISC = "Research, not betting advice. Do the homework! 📊"
+specs = {}
+def cap(first, body, take, q, tags): return f"{first}\n\n{body}\n\nThe takeaway: {take} 🧠\n\n{INV}\n\n{q} 👇\n\n{DISC}\n\n{TAGS} {tags}"
+def top(key, rev=True, n=3): return sorted(((v[key], k) for k, v in T.items()), reverse=rev)[:n]
+def spec(id_, series, why, hook, sub, rows_kick, rows, take, caption, cover_t=5.6, foot=None, colors=("INK", "GOLD")):
+    specs[id_] = {"id": id_, "series": series, "why": why,
+        "slides": [{"kind": "hook", "dur": 3.4, "lines": hook, "colors": list(colors[:len(hook)]), "size": 150, "sub": sub},
+                   {"kind": "rows", "dur": 6.2, "kick": rows_kick, "rows": rows},
+                   {"kind": "text", "dur": 3.4, "head": "THE TAKEAWAY", "lines": take}],
+        "caption": caption, "endsub": "Comment INVITE for early access.", "cover_t": cover_t}
+def p1(x): return f"{x:.1f}"
+
+def pace():
+    hi = top("pace"); lo = top("pace", False, 1)[0]
+    rows = [[NAME[k].upper(), k + " - fastest" if i == 0 else k, p1(v), "POSSESSIONS / 48"] for i, (v, k) in enumerate(hi)]
+    rows[2] = [rows[2][0], rows[2][1], rows[2][2], rows[2][3]]
+    rows.append  # (3 rows max)
+    gap = hi[0][0] - lo[0]
+    spec("quiz_fastest_team", "GUESS THE STAT", "Quiz format: fans argue about the fastest team; pace from the live Team totals page.",
+         ["FASTEST", "TEAM IN THE NBA?"], "Guess before the reveal.", "THE 3 FASTEST TEAMS (PACE)", rows,
+         [f"Slowest team: {NAME[lo[1]]} at {p1(lo[0])}.", f"That is {p1(gap)} more possessions", "a game for the fastest team."],
+         cap(f"🏀 WHO'S THE FASTEST TEAM IN THE NBA? ⚡", f"The {NAME[hi[0][1]]} play at {p1(hi[0][0])} possessions per 48 minutes, then the {NAME[hi[1][1]]} ({p1(hi[1][0])}) and {NAME[hi[2][1]]} ({p1(hi[2][0])}). The slowest? {NAME[lo[1]]} at {p1(lo[0])}. That's {p1(gap)} extra possessions a night for the fast teams.", "pace decides how many chances a game has, so check it before you judge a stat line.", "Did you guess right?", "#Pace #NBATrivia"), cover_t=5.8)
+def net():
+    c = {k: v["ortg"] - v["drtg"] for k, v in T.items()}
+    s = sorted(((v, k) for k, v in c.items()), reverse=True); hi = s[:3]; lo = s[-1]
+    rows = [[NAME[k].upper(), f"{p1(T[k]['ortg'])} off / {p1(T[k]['drtg'])} def", f"{v:+.1f}", "NET RATING"] for v, k in hi]
+    spec("stat_net_rating", "STAT OF THE WEEK", "Net rating is the cleanest team-strength number; top teams are well known.",
+         [NAME[hi[0][1]].upper(), f"NET {hi[0][0]:+.1f}"], "Best in the NBA right now.", "BEST NET RATINGS", rows,
+         [f"Worst: {NAME[lo[1]]} at {lo[0]:+.1f}.", "Points scored minus points allowed", "per 100 possessions."],
+         cap(f"📈 {NAME[hi[0][1]].upper()} HAVE THE BEST NET RATING IN THE NBA: {hi[0][0]:+.1f}", f"Net rating = points scored minus points allowed per 100 possessions. {NAME[hi[0][1]]} {hi[0][0]:+.1f}, {NAME[hi[1][1]]} {hi[1][0]:+.1f}, {NAME[hi[2][1]]} {hi[2][0]:+.1f}. At the other end: {NAME[lo[1]]} at {lo[0]:+.1f}.", "net rating beats the standings for reading how good a team really is.", "Which team on this list surprises you most?", "#NetRating #NBATeams"), cover_t=5.8)
+def threes():
+    hi = top("tpar"); lo = top("tpar", False, 1)[0]
+    rows = [[NAME[k].upper(), f"{v*100:.1f}% of shots", f"{v*100:.0f}%", "FROM THREE"] for v, k in hi]
+    spec("stat_threes_share", "STAT OF THE WEEK", "Team shot diet is a talking point; 3-point share is on the Team totals page.",
+         [NAME[hi[0][1]].upper(), f"{hi[0][0]*100:.0f}% THREES"], f"Fewest: {NAME[lo[1]]} {lo[0]*100:.0f}%.", "MOST 3-POINT HEAVY TEAMS", rows,
+         [f"{NAME[lo[1]]} shoot just {lo[0]*100:.0f}% from deep.", "More threes = bigger swings", "from one night to the next."],
+         cap(f"🎯 {NAME[hi[0][1]].upper()} TAKE {hi[0][0]*100:.0f}% OF THEIR SHOTS FROM THREE", f"Most 3-heavy teams: {NAME[hi[0][1]]} {hi[0][0]*100:.1f}%, {NAME[hi[1][1]]} {hi[1][0]*100:.1f}%, {NAME[hi[2][1]]} {hi[2][0]*100:.1f}%. The other end: {NAME[lo[1]]} at just {lo[0]*100:.1f}%.", "a team that lives on threes has a wider range of outcomes game to game.", "Team that shoots too many or too few threes?", "#ThreePointers #NBATeams"), cover_t=5.8)
+def dvp():
+    G = sorted(((v["G"]["pts"]["allowed"], k) for k, v in B["dvp"].items() if "G" in v), reverse=True)
+    hi, lo = G[:3], G[-1]
+    rows = [[NAME[k].upper(), "guards score vs them", p1(v), "GUARD PTS / GAME"] for v, k in hi]
+    spec("stat_dvp_guards", "MATCHUP WATCH", "Defense vs position is a core app feature and a common fan debate.",
+         [NAME[hi[0][1]].upper(), "GIVE UP THE MOST"], "Points to opposing guards.", "MOST POINTS ALLOWED TO GUARDS", rows,
+         [f"Least: {NAME[lo[1]]} at {p1(lo[0])}.", "Same player, different matchup,", "very different ceiling."],
+         cap(f"🛡️ WHICH DEFENSE GIVES UP THE MOST TO GUARDS? {NAME[hi[0][1]].upper()}", f"Opposing guards average {p1(hi[0][0])} points a game against the {NAME[hi[0][1]]}, then {p1(hi[1][0])} vs {NAME[hi[1][1]]} and {p1(hi[2][0])} vs {NAME[hi[2][1]]}. Against the {NAME[lo[1]]}: only {p1(lo[0])}.", "the matchup moves a player's outlook more than most fans expect.", "Which defense would you want your guard to face?", "#Matchups #DefenseVsPosition"), cover_t=5.8)
+def transition():
+    pt = TR["pt"]["T"]; a = sorted(((v["Transition"][0], v["Transition"][1], k) for k, v in pt.items() if "Transition" in v), reverse=True)
+    eff = sorted(((v["Transition"][1], v["Transition"][0], k) for k, v in pt.items() if "Transition" in v), reverse=True)
+    m = a[0]; worst = eff[-1]; best = eff[0]
+    if m[2] != worst[2]: return
+    rows = [[NAME[m[2]].upper(), "run most often", f"{m[0]*100:.0f}%", "OF PLAYS IN TRANSITION"], [NAME[m[2]].upper(), "points per possession", f"{m[1]:.2f}", "LOWEST IN THE NBA"], [NAME[best[2]].upper(), "points per possession", f"{best[0]:.2f}", "HIGHEST IN THE NBA"]]
+    spec("stat_transition_paradox", "STAT OF THE WEEK", "Surprising: the team that runs most is the least efficient doing it.",
+         [NAME[m[2]].upper(), "RUN THE MOST"], "...and score the least doing it.", "FAST BREAK, BY THE NUMBERS", rows,
+         ["Running a lot is not the same", "as running well.", "Check frequency AND efficiency."],
+         cap(f"🏃 {NAME[m[2]].upper()} RUN MORE THAN ANY TEAM... AND SCORE LESS THAN ANY TEAM WHEN THEY DO", f"{NAME[m[2]]} play {m[0]*100:.0f}% of their possessions in transition (most in the NBA) but average just {m[1]:.2f} points per possession there (lowest). The {NAME[best[2]]} lead at {best[0]:.2f}.", "how often a team does something and how well it does it are two different questions.", "Does your team run too much?", "#Transition #FastBreak"), cover_t=5.8)
+def assists():
+    rows_ = sorted(((v[3], TR["names"][k], v[0]) for k, v in TR["cur"].items() if TR["names"][k] in STARS and v[1] >= 15), reverse=True)[:3]
+    rows = [[n.upper(), tm, p1(a), "ASSISTS / GAME"] for a, n, tm in rows_]
+    spec("stat_assist_leaders", "STAR WATCH", "Assist leaders among stars fans know; from tracking data.",
+         [rows_[0][1].split()[-1].upper(), f"{p1(rows_[0][0])} ASSISTS"], "Most among the stars.", "TOP PLAYMAKERS AMONG STARS", rows,
+         ["Assists need teammates who", "make shots. Look at the", "supporting cast too."],
+         cap(f"🎯 {rows_[0][1].upper()} AVERAGES {p1(rows_[0][0])} ASSISTS", f"Top playmakers among the NBA's stars: {rows_[0][1]} {p1(rows_[0][0])}, {rows_[1][1]} {p1(rows_[1][0])}, {rows_[2][1]} {p1(rows_[2][0])}.", "an assist total is part passer, part teammates finishing.", "Who's the best passer in the league right now?", "#Assists #Playmakers"), cover_t=5.8)
+def rebounds():
+    r = sorted(((v[9], TR["names"][k], v[0], v[6]) for k, v in TR["cur"].items() if TR["names"][k] in STARS and v[1] >= 15), reverse=True)[:3]
+    rows = [[n.upper(), tm, p1(c), f"{p1(rb)} REBOUNDS"] for c, n, tm, rb in r]
+    spec("stat_rebound_chances", "STAR WATCH", "Rebound chances show who is actually near the ball; stars named are well known.",
+         [r[0][1].split()[-1].upper(), f"{p1(r[0][0])} CHANCES"], "Rebound chances per game.", "MOST REBOUND CHANCES (STARS)", rows,
+         ["Chances come before boards.", "Check both numbers", "to see who is being fed."],
+         cap(f"🏀 {r[0][1].upper()} GETS {p1(r[0][0])} REBOUND CHANCES A GAME", f"A rebound chance is a board within reach. {r[0][1]} {p1(r[0][0])} ({p1(r[0][3])} grabbed), {r[1][1]} {p1(r[1][0])} ({p1(r[1][3])}), {r[2][1]} {p1(r[2][0])} ({p1(r[2][3])}).", "chances tell you who is positioned for boards, totals tell you who finishes them.", "Best rebounder in the league?", "#Rebounds #BigMen"), cover_t=5.8)
+def howto():
+    o = max(T, key=lambda k: T[k]["ortg"]); d = max(T, key=lambda k: T[k]["drtg"])
+    rows = [["PACE", "possessions per 48", p1(T[o]["pace"]), NAME[o].upper()], ["OFF RTG", "points per 100 possessions", p1(T[o]["ortg"]), f"{NAME[o].upper()} (BEST)"], ["DEF RTG", "points allowed per 100", p1(T[d]["drtg"]), f"{NAME[d].upper()} (WORST)"]]
+    spec("howto_team_ratings", "HOW TO", "Teaches the three team numbers in the app's Team totals page, with real examples.",
+         ["3 NUMBERS TO CHECK", "BEFORE ANY GAME"], "Pace. Offense. Defense.", "HOW TO READ A TEAM IN 10 SECONDS", rows,
+         ["Fast + weak defense = more shots.", "Slow + great defense = fewer.", "Check all three, every time."],
+         cap("🧠 3 NUMBERS TO CHECK BEFORE ANY GAME", f"1) Pace: possessions per 48 min. 2) Off rating: points scored per 100 possessions ({NAME[o]} lead at {p1(T[o]['ortg'])}). 3) Def rating: points allowed per 100 ({NAME[d]} allow the most at {p1(T[d]['drtg'])}). All three are on the Team totals page.", "a game's script starts with team numbers, not just player numbers.", "Which number do you check first?", "#HowTo #NBA101"), cover_t=5.8)
+FN = dict(pace=pace, net=net, threes=threes, dvp=dvp, transition=transition, assists=assists, rebounds=rebounds, howto=howto)
+for k in (want or FN):
+    FN[k]()
+for i, s in specs.items():
+    json.dump(s, open(f"{OUT}/{i}.json", "w"), indent=1, ensure_ascii=False); print(i)

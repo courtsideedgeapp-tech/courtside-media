@@ -1,0 +1,59 @@
+{
+ "id": "stat_assist_leaders",
+ "series": "STAR WATCH",
+ "why": "Assist leaders among stars fans know; from tracking data.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "YOUNG",
+    "9.0 ASSISTS"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Most among the stars."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "TOP PLAYMAKERS AMONG STARS",
+   "rows": [
+    [
+     "TRAE YOUNG",
+     "WAS",
+     "9.0",
+     "ASSISTS / GAME"
+    ],
+    [
+     "CADE CUNNINGHAM",
+     "DET",
+     "8.3",
+     "ASSISTS / GAME"
+    ],
+    [
+     "FRANZ WAGNER",
+     "ORL",
+     "7.7",
+     "ASSISTS / GAME"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Assists need teammates who",
+    "make shots. Look at the",
+    "supporting cast too."
+   ]
+  }
+ ],
+ "caption": "🎯 TRAE YOUNG AVERAGES 9.0 ASSISTS\n\nTop playmakers among the NBA's stars: Trae Young 9.0, Cade Cunningham 8.3, Franz Wagner 7.7.\n\nThe takeaway: an assist total is part passer, part teammates finishing. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWho's the best passer in the league right now? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Assists #Playmakers",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

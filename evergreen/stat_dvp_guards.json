@@ -1,0 +1,59 @@
+{
+ "id": "stat_dvp_guards",
+ "series": "MATCHUP WATCH",
+ "why": "Defense vs position is a core app feature and a common fan debate.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "HEAT",
+    "GIVE UP THE MOST"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Points to opposing guards."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "MOST POINTS ALLOWED TO GUARDS",
+   "rows": [
+    [
+     "HEAT",
+     "guards score vs them",
+     "67.9",
+     "GUARD PTS / GAME"
+    ],
+    [
+     "PELICANS",
+     "guards score vs them",
+     "60.5",
+     "GUARD PTS / GAME"
+    ],
+    [
+     "JAZZ",
+     "guards score vs them",
+     "60.1",
+     "GUARD PTS / GAME"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Least: Celtics at 45.9.",
+    "Same player, different matchup,",
+    "very different ceiling."
+   ]
+  }
+ ],
+ "caption": "🛡️ WHICH DEFENSE GIVES UP THE MOST TO GUARDS? HEAT\n\nOpposing guards average 67.9 points a game against the Heat, then 60.5 vs Pelicans and 60.1 vs Jazz. Against the Celtics: only 45.9.\n\nThe takeaway: the matchup moves a player's outlook more than most fans expect. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich defense would you want your guard to face? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Matchups #DefenseVsPosition",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}
