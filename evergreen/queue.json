@@ -553,8 +553,10 @@
       "cover": "evergreen/quiz_fastest_team_cover.jpg",
       "caption": "evergreen/quiz_fastest_team.txt",
       "slot": "pm",
-      "status": "pending",
-      "media_id": null
+      "status": "posted",
+      "media_id": "18063996386807078",
+      "tiktok_post_id": "37440",
+      "youtube_post_id": "37441"
     },
     {
       "date": "2026-12-27",
