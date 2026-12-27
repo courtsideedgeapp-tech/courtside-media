@@ -1,0 +1,59 @@
+{
+ "id": "stat_rim_protection",
+ "series": "MATCHUP WATCH",
+ "why": "Rim protection is a team-defense debate fans argue about; from the shot-zone data on the app.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "TRAIL BLAZERS",
+    "ALLOW 62% AT RIM"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "League average: 67.1%."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "TOUGHEST RIMS TO SCORE AT",
+   "rows": [
+    [
+     "TRAIL BLAZERS",
+     "29 rim shots allowed / game",
+     "61.6%",
+     "FG% AT THE RIM"
+    ],
+    [
+     "THUNDER",
+     "29 rim shots allowed / game",
+     "61.9%",
+     "FG% AT THE RIM"
+    ],
+    [
+     "TIMBERWOLVES",
+     "34 rim shots allowed / game",
+     "62.1%",
+     "FG% AT THE RIM"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Easiest: Kings allow 71.7%.",
+    "League average is 67.1%.",
+    "Shot quality matters too."
+   ]
+  }
+ ],
+ "caption": "🛡️ WHO PROTECTS THE RIM BEST? TRAIL BLAZERS ALLOW JUST 61.6% AT THE RIM\n\nOpponent field-goal percentage at the rim: Trail Blazers 61.6%, Thunder 61.9%, Timberwolves 62.1%. League average 67.1%. The easiest rim to score at: Kings at 71.7%.\n\nThe takeaway: where a defense gives up shots tells you more than how many points it allows. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nBest rim protector in the league: team or player? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #RimProtection #NBADefense",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

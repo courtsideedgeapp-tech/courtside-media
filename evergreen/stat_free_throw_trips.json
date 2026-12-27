@@ -1,0 +1,59 @@
+{
+ "id": "stat_free_throw_trips",
+ "series": "STAR WATCH",
+ "why": "Who gets to the line is a star-power debate; from player game logs, stars only.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "DONCIC",
+    "9.5 FT TRIPS"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Free-throw attempts per game."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "MOST FREE THROWS AMONG STARS",
+   "rows": [
+    [
+     "LUKA DONCIC",
+     "LAL",
+     "9.5",
+     "8.1 MADE"
+    ],
+    [
+     "GIANNIS ANTETOKOUNMPO",
+     "MIA",
+     "9.1",
+     "5.6 MADE"
+    ],
+    [
+     "VICTOR WEMBANYAMA",
+     "SAS",
+     "8.7",
+     "6.9 MADE"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Getting to the line is a skill.",
+    "It also keeps scoring steady",
+    "on cold shooting nights."
+   ]
+  }
+ ],
+ "caption": "🎯 LUKA DONCIC GETS TO THE LINE 9.5 TIMES A GAME\n\nFree-throw attempts per game among the NBA's stars: Luka Doncic 9.5, Giannis Antetokounmpo 9.1, Victor Wembanyama 8.7. Made per game: 8.1, 5.6, 6.9.\n\nThe takeaway: a player who lives at the line has a higher floor than one who lives on jumpers. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWho gets the most whistles, the star or the refs? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #FreeThrows #StarPlayers",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

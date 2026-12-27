@@ -1,0 +1,59 @@
+{
+ "id": "quiz_offensive_rebounding",
+ "series": "GUESS THE STAT",
+ "why": "Quiz: which team crashes the offensive glass; from the Team totals page.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "BEST OFFENSIVE",
+    "REBOUNDING TEAM?"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Guess before the reveal."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "THE 3 BEST ON THE OFFENSIVE GLASS",
+   "rows": [
+    [
+     "HORNETS",
+     "CHA",
+     "33.1%",
+     "OFFENSIVE REBOUND RATE"
+    ],
+    [
+     "ROCKETS",
+     "HOU",
+     "31.7%",
+     "OFFENSIVE REBOUND RATE"
+    ],
+    [
+     "MAVERICKS",
+     "DAL",
+     "30.4%",
+     "OFFENSIVE REBOUND RATE"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Fewest second chances: 76ers at 22.5%.",
+    "Extra possessions add up",
+    "over a whole game."
+   ]
+  }
+ ],
+ "caption": "🏀 WHO'S THE BEST OFFENSIVE REBOUNDING TEAM? 🤔\n\nOffensive rebound rate: Hornets 33.1%, Rockets 31.7%, Mavericks 30.4%. The lowest: 76ers at 22.5%.\n\nThe takeaway: second chances are free possessions, and some teams build their whole style on them. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDid you guess the right team? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Rebounding #NBATrivia",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

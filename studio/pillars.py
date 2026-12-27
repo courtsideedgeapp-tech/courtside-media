@@ -88,7 +88,52 @@ def howto():
          ["3 NUMBERS TO CHECK", "BEFORE ANY GAME"], "Pace. Offense. Defense.", "HOW TO READ A TEAM IN 10 SECONDS", rows,
          ["Fast + weak defense = more shots.", "Slow + great defense = fewer.", "Check all three, every time."],
          cap("🧠 3 NUMBERS TO CHECK BEFORE ANY GAME", f"1) Pace: possessions per 48 min. 2) Off rating: points scored per 100 possessions ({NAME[o]} lead at {p1(T[o]['ortg'])}). 3) Def rating: points allowed per 100 ({NAME[d]} allow the most at {p1(T[d]['drtg'])}). All three are on the Team totals page.", "a game's script starts with team numbers, not just player numbers.", "Which number do you check first?", "#HowTo #NBA101"), cover_t=5.8)
-FN = dict(pace=pace, net=net, threes=threes, dvp=dvp, transition=transition, assists=assists, rebounds=rebounds, howto=howto)
+
+def rim():
+    ZD = B["zoneDef"]; lg = B["zoneLeague"]; lgp = lg[0] / lg[1] * 100
+    r = sorted(((v[0] / v[1] * 100, k, v[1] / T[k]["g"]) for k, v in ZD.items() if k in T and v[1] > 300))
+    lo, hi = r[:3], r[-1]
+    rows = [[NAME[k].upper(), f"{a:.0f} rim shots allowed / game", f"{p:.1f}%", "FG% AT THE RIM"] for p, k, a in lo]
+    spec("stat_rim_protection", "MATCHUP WATCH", "Rim protection is a team-defense debate fans argue about; from the shot-zone data on the app.",
+         [NAME[lo[0][1]].upper(), f"ALLOW {lo[0][0]:.0f}% AT RIM"], f"League average: {lgp:.1f}%.", "TOUGHEST RIMS TO SCORE AT", rows,
+         [f"Easiest: {NAME[hi[1]]} allow {hi[0]:.1f}%.", f"League average is {lgp:.1f}%.", "Shot quality matters too."],
+         cap(f"🛡️ WHO PROTECTS THE RIM BEST? {NAME[lo[0][1]].upper()} ALLOW JUST {lo[0][0]:.1f}% AT THE RIM", f"Opponent field-goal percentage at the rim: {NAME[lo[0][1]]} {lo[0][0]:.1f}%, {NAME[lo[1][1]]} {lo[1][0]:.1f}%, {NAME[lo[2][1]]} {lo[2][0]:.1f}%. League average {lgp:.1f}%. The easiest rim to score at: {NAME[hi[1]]} at {hi[0]:.1f}%.", "where a defense gives up shots tells you more than how many points it allows.", "Best rim protector in the league: team or player?", "#RimProtection #NBADefense"), cover_t=5.8)
+def ft_stars():
+    out = []
+    for p in json.load(open(f"{D}/players.json")):
+        if p.get("name") not in STARS or not p.get("logc"): continue
+        k = p["logc"]["k"]; rs = [dict(zip(k, r)) for r in p["logc"]["r"] if r[k.index("season")] == "2026-27" and r[k.index("st")] == "reg" and (r[k.index("min")] or 0) > 0]
+        if len(rs) < 15: continue
+        fa = sum(r["fta"] for r in rs) / len(rs); fm = sum(r["ftm"] for r in rs) / len(rs)
+        out.append((fa, p["name"], p["team"], fm, len(rs)))
+    r = sorted(out, reverse=True)[:3]
+    rows = [[n.upper(), tm, p1(a), f"{p1(m)} MADE"] for a, n, tm, m, g in r]
+    spec("stat_free_throw_trips", "STAR WATCH", "Who gets to the line is a star-power debate; from player game logs, stars only.",
+         [r[0][1].split()[-1].upper(), f"{p1(r[0][0])} FT TRIPS"], "Free-throw attempts per game.", "MOST FREE THROWS AMONG STARS", rows,
+         ["Getting to the line is a skill.", "It also keeps scoring steady", "on cold shooting nights."],
+         cap(f"🎯 {r[0][1].upper()} GETS TO THE LINE {p1(r[0][0])} TIMES A GAME", f"Free-throw attempts per game among the NBA's stars: {r[0][1]} {p1(r[0][0])}, {r[1][1]} {p1(r[1][0])}, {r[2][1]} {p1(r[2][0])}. Made per game: {p1(r[0][3])}, {p1(r[1][3])}, {p1(r[2][3])}.", "a player who lives at the line has a higher floor than one who lives on jumpers.", "Who gets the most whistles, the star or the refs?", "#FreeThrows #StarPlayers"), cover_t=5.8)
+def orb():
+    hi = top("orb"); lo = top("orb", False, 1)[0]
+    rows = [[NAME[k].upper(), k, f"{v*100:.1f}%", "OFFENSIVE REBOUND RATE"] for v, k in hi]
+    spec("quiz_offensive_rebounding", "GUESS THE STAT", "Quiz: which team crashes the offensive glass; from the Team totals page.",
+         ["BEST OFFENSIVE", "REBOUNDING TEAM?"], "Guess before the reveal.", "THE 3 BEST ON THE OFFENSIVE GLASS", rows,
+         [f"Fewest second chances: {NAME[lo[1]]} at {lo[0]*100:.1f}%.", "Extra possessions add up", "over a whole game."],
+         cap(f"🏀 WHO'S THE BEST OFFENSIVE REBOUNDING TEAM? 🤔", f"Offensive rebound rate: {NAME[hi[0][1]]} {hi[0][0]*100:.1f}%, {NAME[hi[1][1]]} {hi[1][0]*100:.1f}%, {NAME[hi[2][1]]} {hi[2][0]*100:.1f}%. The lowest: {NAME[lo[1]]} at {lo[0]*100:.1f}%.", "second chances are free possessions, and some teams build their whole style on them.", "Did you guess the right team?", "#Rebounding #NBATrivia"), cover_t=5.8)
+def tov():
+    hi = top("tov"); lo = top("tov", False, 1)[0]
+    rows = [[NAME[k].upper(), k, p1(v), "TURNOVERS / GAME"] for v, k in hi]
+    spec("quiz_turnovers", "GUESS THE STAT", "Quiz: which team gives it away most; from the Team totals page.",
+         ["MOST CARELESS", "TEAM IN THE NBA?"], "Guess before the reveal.", "MOST TURNOVERS PER GAME", rows,
+         [f"Fewest: {NAME[lo[1]]} at {p1(lo[0])}.", "Every giveaway is a shot", "the other team gets."],
+         cap(f"🏀 WHICH TEAM TURNS IT OVER THE MOST? 😬", f"Turnovers per game: {NAME[hi[0][1]]} {p1(hi[0][0])}, {NAME[hi[1][1]]} {p1(hi[1][0])}, {NAME[hi[2][1]]} {p1(hi[2][0])}. The cleanest team: {NAME[lo[1]]} at {p1(lo[0])}.", "turnovers cost a shot attempt, so they hide inside scoring numbers.", "Which team would you guess?", "#Turnovers #NBATrivia"), cover_t=5.8)
+def ftr():
+    hi = top("ftr"); lo = top("ftr", False, 1)[0]
+    rows = [[NAME[k].upper(), k, f"{v:.3f}", "FT ATTEMPTS PER SHOT"] for v, k in hi]
+    spec("stat_free_throw_rate", "STAT OF THE WEEK", "Which teams live at the line; from the Team totals page.",
+         [NAME[hi[0][1]].upper(), "LIVE AT THE LINE"], f"FT rate {hi[0][0]:.3f}.", "HIGHEST FREE-THROW RATE", rows,
+         [f"Lowest: {NAME[lo[1]]} at {lo[0]:.3f}.", "Free throws are the most", "efficient shots in the game."],
+         cap(f"🎯 {NAME[hi[0][1]].upper()} GET TO THE LINE MORE THAN ANY TEAM", f"Free-throw rate (attempts per field-goal attempt): {NAME[hi[0][1]]} {hi[0][0]:.3f}, {NAME[hi[1][1]]} {hi[1][0]:.3f}, {NAME[hi[2][1]]} {hi[2][0]:.3f}. Lowest: {NAME[lo[1]]} at {lo[0]:.3f}.", "free throws are the most efficient shots, so a high rate lifts a team's floor.", "Do these teams get friendly whistles?", "#FreeThrows #NBATeams"), cover_t=5.8)
+FN = dict(rim=rim, ft_stars=ft_stars, orb=orb, tov=tov, ftr=ftr, pace=pace, net=net, threes=threes, dvp=dvp, transition=transition, assists=assists, rebounds=rebounds, howto=howto)
 for k in (want or FN):
     FN[k]()
 for i, s in specs.items():
