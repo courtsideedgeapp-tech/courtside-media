@@ -637,8 +637,10 @@
       "cover": "evergreen/stat_threes_share_cover.jpg",
       "caption": "evergreen/stat_threes_share.txt",
       "slot": "pm",
-      "status": "pending",
-      "media_id": null
+      "status": "posted",
+      "media_id": "18656754508001388",
+      "tiktok_post_id": "7724882877481274645",
+      "youtube_post_id": "42958"
     },
     {
       "date": "2026-12-30",
