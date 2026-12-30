@@ -533,7 +533,7 @@
   {
    "date": "2026-12-26",
    "id": "stat_transition_paradox",
-   "title": "\ud83c\udfc3 HEAT RUN MORE THAN ANY TEAM... AND SCORE LESS THAN ANY TEAM WHEN THEY DO",
+   "title": "🏃 HEAT RUN MORE THAN ANY TEAM... AND SCORE LESS THAN ANY TEAM WHEN THEY DO",
    "type": "stat",
    "mp4": "evergreen/stat_transition_paradox.mp4",
    "cover": "evergreen/stat_transition_paradox_cover.jpg",
@@ -547,7 +547,7 @@
   {
    "date": "2026-12-26",
    "id": "quiz_fastest_team",
-   "title": "\ud83c\udfc0 WHO'S THE FASTEST TEAM IN THE NBA? \u26a1",
+   "title": "🏀 WHO'S THE FASTEST TEAM IN THE NBA? ⚡",
    "type": "quiz",
    "mp4": "evergreen/quiz_fastest_team.mp4",
    "cover": "evergreen/quiz_fastest_team_cover.jpg",
@@ -561,7 +561,7 @@
   {
    "date": "2026-12-27",
    "id": "stat_assist_leaders",
-   "title": "\ud83c\udfaf TRAE YOUNG AVERAGES 9.0 ASSISTS",
+   "title": "🎯 TRAE YOUNG AVERAGES 9.0 ASSISTS",
    "type": "stat",
    "mp4": "evergreen/stat_assist_leaders.mp4",
    "cover": "evergreen/stat_assist_leaders_cover.jpg",
@@ -575,7 +575,7 @@
   {
    "date": "2026-12-27",
    "id": "howto_team_ratings",
-   "title": "\ud83e\udde0 3 NUMBERS TO CHECK BEFORE ANY GAME",
+   "title": "🧠 3 NUMBERS TO CHECK BEFORE ANY GAME",
    "type": "howto",
    "mp4": "evergreen/howto_team_ratings.mp4",
    "cover": "evergreen/howto_team_ratings_cover.jpg",
@@ -589,7 +589,7 @@
   {
    "date": "2026-12-28",
    "id": "stat_dvp_guards",
-   "title": "\ud83d\udee1\ufe0f WHICH DEFENSE GIVES UP THE MOST TO GUARDS? HEAT",
+   "title": "🛡️ WHICH DEFENSE GIVES UP THE MOST TO GUARDS? HEAT",
    "type": "stat",
    "mp4": "evergreen/stat_dvp_guards.mp4",
    "cover": "evergreen/stat_dvp_guards_cover.jpg",
@@ -603,7 +603,7 @@
   {
    "date": "2026-12-28",
    "id": "stat_net_rating",
-   "title": "\ud83d\udcc8 CELTICS HAVE THE BEST NET RATING IN THE NBA: +10.3",
+   "title": "📈 CELTICS HAVE THE BEST NET RATING IN THE NBA: +10.3",
    "type": "stat",
    "mp4": "evergreen/stat_net_rating.mp4",
    "cover": "evergreen/stat_net_rating_cover.jpg",
@@ -617,7 +617,7 @@
   {
    "date": "2026-12-29",
    "id": "stat_rebound_chances",
-   "title": "\ud83c\udfc0 DOMANTAS SABONIS GETS 22.2 REBOUND CHANCES A GAME",
+   "title": "🏀 DOMANTAS SABONIS GETS 22.2 REBOUND CHANCES A GAME",
    "type": "stat",
    "mp4": "evergreen/stat_rebound_chances.mp4",
    "cover": "evergreen/stat_rebound_chances_cover.jpg",
@@ -631,7 +631,7 @@
   {
    "date": "2026-12-29",
    "id": "stat_threes_share",
-   "title": "\ud83c\udfaf TRAIL BLAZERS TAKE 50% OF THEIR SHOTS FROM THREE",
+   "title": "🎯 TRAIL BLAZERS TAKE 50% OF THEIR SHOTS FROM THREE",
    "type": "stat",
    "mp4": "evergreen/stat_threes_share.mp4",
    "cover": "evergreen/stat_threes_share_cover.jpg",
@@ -677,6 +677,78 @@
    "mp4": "evergreen/quiz_offensive_rebounding.mp4",
    "cover": "evergreen/quiz_offensive_rebounding_cover.jpg",
    "caption": "evergreen/quiz_offensive_rebounding.txt",
+   "slot": "am",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2026-12-31",
+   "id": "stat_teammate_out",
+   "title": "LeBron James scores 21.0 when Joel Embiid sits (17.1 with him)",
+   "type": "stat",
+   "mp4": "evergreen/stat_teammate_out.mp4",
+   "cover": "evergreen/stat_teammate_out_cover.jpg",
+   "caption": "evergreen/stat_teammate_out.txt",
+   "slot": "pm",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2027-01-01",
+   "id": "myth_back_to_back_stars",
+   "title": "The back-to-back myth: Maxey scores 26.8 on night 2",
+   "type": "myth",
+   "mp4": "evergreen/myth_back_to_back_stars.mp4",
+   "cover": "evergreen/myth_back_to_back_stars_cover.jpg",
+   "caption": "evergreen/myth_back_to_back_stars.txt",
+   "slot": "am",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2027-01-01",
+   "id": "quiz_corner_threes",
+   "title": "Which defense gives up the most corner threes? Guess",
+   "type": "quiz",
+   "mp4": "evergreen/quiz_corner_threes.mp4",
+   "cover": "evergreen/quiz_corner_threes_cover.jpg",
+   "caption": "evergreen/quiz_corner_threes.txt",
+   "slot": "pm",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2027-01-02",
+   "id": "stat_fourth_quarter_scorers",
+   "title": "Donovan Mitchell scores 7.6 a game in the 4th quarter",
+   "type": "stat",
+   "mp4": "evergreen/stat_fourth_quarter_scorers.mp4",
+   "cover": "evergreen/stat_fourth_quarter_scorers_cover.jpg",
+   "caption": "evergreen/stat_fourth_quarter_scorers.txt",
+   "slot": "am",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2027-01-02",
+   "id": "quiz_turnovers",
+   "title": "Which team turns it over the most? Guess",
+   "type": "quiz",
+   "mp4": "evergreen/quiz_turnovers.mp4",
+   "cover": "evergreen/quiz_turnovers_cover.jpg",
+   "caption": "evergreen/quiz_turnovers.txt",
+   "slot": "pm",
+   "status": "pending",
+   "media_id": null
+  },
+  {
+   "date": "2027-01-03",
+   "id": "howto_defense_vs_position",
+   "title": "How to read defense vs position: Nuggets allow 49.3 to forwards",
+   "type": "howto",
+   "mp4": "evergreen/howto_defense_vs_position.mp4",
+   "cover": "evergreen/howto_defense_vs_position_cover.jpg",
+   "caption": "evergreen/howto_defense_vs_position.txt",
    "slot": "am",
    "status": "pending",
    "media_id": null
@@ -739,6 +811,12 @@
   "stat_threes_share",
   "stat_rim_protection",
   "stat_free_throw_trips",
-  "quiz_offensive_rebounding"
+  "quiz_offensive_rebounding",
+  "stat_teammate_out",
+  "myth_back_to_back_stars",
+  "quiz_corner_threes",
+  "stat_fourth_quarter_scorers",
+  "quiz_turnovers",
+  "howto_defense_vs_position"
  ]
 }

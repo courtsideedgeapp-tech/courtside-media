@@ -1,0 +1,59 @@
+{
+ "id": "howto_defense_vs_position",
+ "series": "HOW TO",
+ "why": "Teaches the app's Defense vs Position page with the real top and bottom team.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "NUGGETS",
+    "ALLOW 49.3 TO FORWARDS"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Timberwolves allow just 38.1."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "HOW TO READ DEFENSE VS POSITION",
+   "rows": [
+    [
+     "NUGGETS",
+     "give up the most to forwards",
+     "49.3",
+     "FORWARD PTS ALLOWED / GAME"
+    ],
+    [
+     "TIMBERWOLVES",
+     "give up the least to forwards",
+     "38.1",
+     "FORWARD PTS ALLOWED / GAME"
+    ],
+    [
+     "THE GAP",
+     "league average is 42.1",
+     "11.2",
+     "POINTS BETWEEN THEM"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Pick the position, then",
+    "look at what the defense",
+    "allows to that position."
+   ]
+  }
+ ],
+ "caption": "🧠 HOW TO READ DEFENSE VS POSITION: NUGGETS ALLOW 49.3 TO FORWARDS\n\nOpposing forwards combine for 49.3 points a game against the Nuggets but just 38.1 against the Timberwolves. League average: 42.1. Open Defense vs Position in the app, pick a position and compare the team to the league line.\n\nThe takeaway: a good matchup can be worth more than a good night of rest. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich defense do you fear most? One team. 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #HowTo #DefenseVsPosition",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

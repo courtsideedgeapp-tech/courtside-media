@@ -1,0 +1,59 @@
+{
+ "id": "stat_fourth_quarter_scorers",
+ "series": "STAR WATCH",
+ "why": "Who scores in the 4th is a star-debate staple; quarter splits from the app's tracking data, stars only, last 20 games.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "MITCHELL",
+    "7.6 IN THE 4TH"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Fourth-quarter points per game."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "TOP 4TH-QUARTER SCORERS (STARS)",
+   "rows": [
+    [
+     "DONOVAN MITCHELL",
+     "26.2 pts a game, last 20",
+     "7.6",
+     "4TH-QUARTER PTS / GAME"
+    ],
+    [
+     "SCOTTIE BARNES",
+     "27.8 pts a game, last 20",
+     "7.5",
+     "4TH-QUARTER PTS / GAME"
+    ],
+    [
+     "VICTOR WEMBANYAMA",
+     "32.6 pts a game, last 20",
+     "7.2",
+     "4TH-QUARTER PTS / GAME"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Mitchell gets 29% of his points",
+    "in the final 12 minutes.",
+    "Last 20 games."
+   ]
+  }
+ ],
+ "caption": "🔥 WHO SCORES THE MOST IN THE 4TH? DONOVAN MITCHELL: 7.6 A GAME\n\nFourth-quarter points per game over the last 20 games: Donovan Mitchell 7.6 (of 26.2 total), Scottie Barnes 7.5 (of 27.8), Victor Wembanyama 7.2 (of 32.6).\n\nThe takeaway: late-game scoring shows who the offense runs through when it matters. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWho do you want with the ball in the 4th? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Clutch #FourthQuarter",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

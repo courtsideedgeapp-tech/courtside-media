@@ -1,0 +1,59 @@
+{
+ "id": "quiz_corner_threes",
+ "series": "GUESS THE STAT",
+ "why": "Quiz: which defense leaves the corners open most; opponent shot-zone data from the app's Team pages.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "WHO GIVES UP THE",
+    "MOST CORNER 3s?"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Guess before the reveal."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "MOST CORNER THREES ALLOWED (SHARE)",
+   "rows": [
+    [
+     "KNICKS",
+     "opponents hit 37.2% of them",
+     "14.1%",
+     "OF SHOTS ALLOWED ARE CORNER 3s"
+    ],
+    [
+     "THUNDER",
+     "opponents hit 39.6% of them",
+     "14.0%",
+     "OF SHOTS ALLOWED ARE CORNER 3s"
+    ],
+    [
+     "CELTICS",
+     "opponents hit 35.4% of them",
+     "13.5%",
+     "OF SHOTS ALLOWED ARE CORNER 3s"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Fewest: Timberwolves at 8.3%.",
+    "League average: 11.6%.",
+    "The corner is the shortest three."
+   ]
+  }
+ ],
+ "caption": "📍 WHICH DEFENSE GIVES UP THE MOST CORNER THREES? 🤔\n\nShare of opponent shots that are corner threes: Knicks 14.1%, Thunder 14.0%, Celtics 13.5%. League average 11.6%. The fewest: Timberwolves at 8.3%.\n\nThe takeaway: the corner is the shortest three, so how a defense guards it shows up in shot quality. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDid you guess right? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #CornerThree #NBADefense",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

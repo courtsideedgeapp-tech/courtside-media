@@ -1,0 +1,59 @@
+{
+ "id": "stat_teammate_out",
+ "series": "TEAMMATE OUT",
+ "why": "Star vs star on one team: what changes for one when the other sits. Both are stars.json names, past games only.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "JAMES",
+    "21.0 WITHOUT EMBIID"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Versus 17.1 when Embiid plays."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "JAMES WHEN EMBIID SITS",
+   "rows": [
+    [
+     "POINTS",
+     "6 games without Embiid",
+     "21.0",
+     "VS 17.1 WITH HIM"
+    ],
+    [
+     "SHOTS",
+     "6 games without Embiid",
+     "13.5",
+     "VS 12.9 WITH HIM"
+    ],
+    [
+     "ASSISTS",
+     "6 games without Embiid",
+     "7.7",
+     "VS 6.4 WITH HIM"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Minutes: 32.8 vs 32.3.",
+    "Shots: 13.5 vs 12.9.",
+    "Small sample: 6 games."
+   ]
+  }
+ ],
+ "caption": "🔄 LEBRON JAMES SCORES 21.0 WHEN JOEL EMBIID SITS (VS 17.1 WITH HIM)\n\nIn the 6 games Joel Embiid missed, LeBron James averaged 21.0 points, 13.5 shots and 7.7 assists. In the 19 games they played together: 17.1 points, 12.9 shots, 6.4 assists. Small sample, so treat it as a hint.\n\nThe takeaway: when a co-star is out, the usage has to go somewhere. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDoes James look better with or without Embiid? One word. 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #TeammateOut #UsageRate",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

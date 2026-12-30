@@ -133,7 +133,95 @@ def ftr():
          [NAME[hi[0][1]].upper(), "LIVE AT THE LINE"], f"FT rate {hi[0][0]:.3f}.", "HIGHEST FREE-THROW RATE", rows,
          [f"Lowest: {NAME[lo[1]]} at {lo[0]:.3f}.", "Free throws are the most", "efficient shots in the game."],
          cap(f"🎯 {NAME[hi[0][1]].upper()} GET TO THE LINE MORE THAN ANY TEAM", f"Free-throw rate (attempts per field-goal attempt): {NAME[hi[0][1]]} {hi[0][0]:.3f}, {NAME[hi[1][1]]} {hi[1][0]:.3f}, {NAME[hi[2][1]]} {hi[2][0]:.3f}. Lowest: {NAME[lo[1]]} at {lo[0]:.3f}.", "free throws are the most efficient shots, so a high rate lifts a team's floor.", "Do these teams get friendly whistles?", "#FreeThrows #NBATeams"), cover_t=5.8)
-FN = dict(rim=rim, ft_stars=ft_stars, orb=orb, tov=tov, ftr=ftr, pace=pace, net=net, threes=threes, dvp=dvp, transition=transition, assists=assists, rebounds=rebounds, howto=howto)
+
+# ---- Dec 30 additions: teammate-out, back-to-back splits, 4th-quarter scoring, corner threes, how-to defense vs position ----
+import datetime as _dt
+_STAR_ORDER = json.load(open(os.path.join(os.path.dirname(__file__), "..", "evergreen", "stars.json")))["players"]
+_PL = None
+def _players():
+    global _PL
+    if _PL is None: _PL = {q["name"]: q for q in json.load(open(f"{D}/players.json")) if "name" in q and q.get("logc")}
+    return _PL
+def _log(n):
+    k = _players()[n]["logc"]["k"]
+    return [dict(zip(k, r)) for r in _players()[n]["logc"]["r"] if r[k.index("season")] == "2026-27" and r[k.index("st")] == "reg" and (r[k.index("min")] or 0) > 0]
+def _avg(rs, k): return sum(r[k] for r in rs) / len(rs)
+def _fame(n): return _STAR_ORDER.index(n) if n in _STAR_ORDER else 999
+def tmout():
+    # star A in games star B (same team) missed vs games both played; past games only, dates cross-checked against B's own log
+    c = []
+    for n, q in _players().items():
+        if n not in STARS: continue
+        L = _log(n)
+        for w in q.get("withouts") or []:
+            b = w["name"]
+            if b not in STARS or b not in _players(): continue
+            bd = {r["d"] for r in _log(b)}; gd = {g["d"] for g in w["games"]}
+            wo = [r for r in L if r["d"] not in bd and r["d"] in gd]; wi = [r for r in L if r["d"] in bd]
+            if len(wo) >= 5 and len(wi) >= 10 and _avg(wo, "pts") - _avg(wi, "pts") >= 2.5:
+                c.append((_avg(wo, "pts") - _avg(wi, "pts"), -(_fame(n) + _fame(b)), n, b, wo, wi))
+    if not c: return
+    c.sort(reverse=True); d, _, a, b, wo, wi = c[0]  # biggest jump among star pairs (>= 2.5 pts, >= 5 games without)
+    ln = a.split()[-1]; bn = b.split()[-1]
+    rows = [["POINTS", f"{len(wo)} games without {bn}", p1(_avg(wo, "pts")), f"VS {p1(_avg(wi, 'pts'))} WITH HIM"],
+            ["SHOTS", f"{len(wo)} games without {bn}", p1(_avg(wo, "fga")), f"VS {p1(_avg(wi, 'fga'))} WITH HIM"],
+            ["ASSISTS", f"{len(wo)} games without {bn}", p1(_avg(wo, "ast")), f"VS {p1(_avg(wi, 'ast'))} WITH HIM"]]
+    spec("stat_teammate_out", "TEAMMATE OUT", "Star vs star on one team: what changes for one when the other sits. Both are stars.json names, past games only.",
+         [ln.upper(), f"{p1(_avg(wo, 'pts'))} WITHOUT {bn.upper()}"], f"Versus {p1(_avg(wi, 'pts'))} when {bn} plays.", f"{ln.upper()} WHEN {bn.upper()} SITS", rows,
+         [f"Minutes: {p1(_avg(wo, 'min'))} vs {p1(_avg(wi, 'min'))}.", f"Shots: {p1(_avg(wo, 'fga'))} vs {p1(_avg(wi, 'fga'))}.", f"Small sample: {len(wo)} games."],
+         cap(f"🔄 {a.upper()} SCORES {p1(_avg(wo, 'pts'))} WHEN {b.upper()} SITS (VS {p1(_avg(wi, 'pts'))} WITH HIM)", f"In the {len(wo)} games {b} missed, {a} averaged {p1(_avg(wo, 'pts'))} points, {p1(_avg(wo, 'fga'))} shots and {p1(_avg(wo, 'ast'))} assists. In the {len(wi)} games they played together: {p1(_avg(wi, 'pts'))} points, {p1(_avg(wi, 'fga'))} shots, {p1(_avg(wi, 'ast'))} assists. Small sample, so treat it as a hint.", "when a co-star is out, the usage has to go somewhere.", f"Does {ln} look better with or without {bn}? One word.", "#TeammateOut #UsageRate"), cover_t=5.8)
+def b2b():
+    td = {}
+    for n in _players():
+        for r in _log(n): td.setdefault(r["tm"], set()).add(r["d"])
+    pv = lambda d: (_dt.date.fromisoformat(d) - _dt.timedelta(days=1)).isoformat()
+    c = []
+    for n in _players():
+        if n not in STARS: continue
+        L = _log(n)
+        if len(L) < 15: continue
+        bb = [r for r in L if pv(r["d"]) in td[r["tm"]]]; rs = [r for r in L if pv(r["d"]) not in td[r["tm"]]]
+        if len(bb) >= 5 and len(rs) >= 8 and _avg(bb, "pts") > _avg(rs, "pts"): c.append((_avg(bb, "pts") - _avg(rs, "pts"), n, _players()[n]["team"], bb, rs))
+    c = sorted(c, reverse=True)[:3]
+    if len(c) < 3: return
+    c.sort(key=lambda x: _fame(x[1])); lead = c[0]
+    rows = [[n.upper(), f"{len(bb)} back-to-backs vs {len(rs)} rested games", p1(_avg(bb, "pts")), f"PTS ON NIGHT 2 (VS {p1(_avg(rs, 'pts'))})"] for _, n, tm, bb, rs in c]
+    ln = lead[1].split()[-1]
+    spec("myth_back_to_back_stars", "MYTH", "Back-to-backs 'always hurt' is a classic fan argument; these stars scored MORE on the second night (stars.json names only).",
+         [ln.upper(), f"{p1(_avg(lead[3], 'pts'))} ON BACK-TO-BACKS"], f"Versus {p1(_avg(lead[4], 'pts'))} with rest.", "STARS WHO SCORE MORE ON NIGHT 2", rows,
+         [f"Small samples ({min(len(x[3]) for x in c)}-{max(len(x[3]) for x in c)} back-to-backs),", "so treat it as a hint,", "not a rule."],
+         cap(f"🔥 THE BACK-TO-BACK MYTH? {lead[1].upper()} SCORES {p1(_avg(lead[3], 'pts'))} ON NIGHT 2 (VS {p1(_avg(lead[4], 'pts'))} RESTED)", f"A back-to-back means the second game of consecutive days. Stars scoring more on night 2: " + "; ".join(f"{n} {p1(_avg(bb, 'pts'))} vs {p1(_avg(rs, 'pts'))} rested ({len(bb)} games)" for _, n, tm, bb, rs in c) + ". Small samples, so a hint, not a rule.", "one tired night is not a trend, so check the split before you assume.", "Do back-to-backs really matter? YES or NO.", "#BackToBack #NBAMyths"), cover_t=5.8)
+def q4():
+    tr = json.load(open(f"{D}/tracking.json")); c = []
+    for pid, rows in tr["qm"].items():
+        n = tr["names"].get(pid)
+        if n in STARS and len(rows) >= 20: c.append((sum(r[8] for r in rows) / len(rows), n, sum(sum(r[5:9]) for r in rows) / len(rows), len(rows), _players().get(n, {}).get("team", "")))
+    r = sorted(c, reverse=True)[:3]
+    rows = [[n.upper(), f"{p1(t)} pts a game, last {g}", p1(a), "4TH-QUARTER PTS / GAME"] for a, n, t, g, tm in r]
+    spec("stat_fourth_quarter_scorers", "STAR WATCH", "Who scores in the 4th is a star-debate staple; quarter splits from the app's tracking data, stars only, last 20 games.",
+         [r[0][1].split()[-1].upper(), f"{p1(r[0][0])} IN THE 4TH"], "Fourth-quarter points per game.", "TOP 4TH-QUARTER SCORERS (STARS)", rows,
+         [f"{r[0][1].split()[-1]} gets {r[0][0]/r[0][2]*100:.0f}% of his points", "in the final 12 minutes.", f"Last {r[0][3]} games."],
+         cap(f"🔥 WHO SCORES THE MOST IN THE 4TH? {r[0][1].upper()}: {p1(r[0][0])} A GAME", f"Fourth-quarter points per game over the last {r[0][3]} games: {r[0][1]} {p1(r[0][0])} (of {p1(r[0][2])} total), {r[1][1]} {p1(r[1][0])} (of {p1(r[1][2])}), {r[2][1]} {p1(r[2][0])} (of {p1(r[2][2])}).", "late-game scoring shows who the offense runs through when it matters.", "Who do you want with the ball in the 4th?", "#Clutch #FourthQuarter"), cover_t=5.8)
+def zones():
+    Z = B["zoneDef"]; ZL = B["zoneLeague"]  # opponent shots by zone: [fgm, fga] x 10 zones; zones order ra,paint,midL,midC,midR,c3L,c3R,a3L,a3C,a3R
+    corner = lambda v: (v[11] + v[13]) / sum(v[1::2])
+    acc = lambda v: (v[10] + v[12]) / (v[11] + v[13]) * 100
+    sh = sorted(((corner(v), k) for k, v in Z.items() if k in T), reverse=True); lg = corner(ZL)
+    hi, lo = sh[:3], sh[-1]
+    rows = [[NAME[k].upper(), f"opponents hit {acc(Z[k]):.1f}% of them", f"{v*100:.1f}%", "OF SHOTS ALLOWED ARE CORNER 3s"] for v, k in hi]
+    spec("quiz_corner_threes", "GUESS THE STAT", "Quiz: which defense leaves the corners open most; opponent shot-zone data from the app's Team pages.",
+         ["WHO GIVES UP THE", "MOST CORNER 3s?"], "Guess before the reveal.", "MOST CORNER THREES ALLOWED (SHARE)", rows,
+         [f"Fewest: {NAME[lo[1]]} at {lo[0]*100:.1f}%.", f"League average: {lg*100:.1f}%.", "The corner is the shortest three."],
+         cap(f"📍 WHICH DEFENSE GIVES UP THE MOST CORNER THREES? 🤔", f"Share of opponent shots that are corner threes: {NAME[hi[0][1]]} {hi[0][0]*100:.1f}%, {NAME[hi[1][1]]} {hi[1][0]*100:.1f}%, {NAME[hi[2][1]]} {hi[2][0]*100:.1f}%. League average {lg*100:.1f}%. The fewest: {NAME[lo[1]]} at {lo[0]*100:.1f}%.", "the corner is the shortest three, so how a defense guards it shows up in shot quality.", "Did you guess right?", "#CornerThree #NBADefense"), cover_t=5.8)
+def howto_dvp():
+    F = sorted(((v["F"]["pts"]["allowed"], k) for k, v in B["dvp"].items() if "F" in v and k in NAME), reverse=True)
+    hi, lo = F[0], F[-1]; avg = sum(v for v, _ in F) / len(F)
+    rows = [[NAME[hi[1]].upper(), "give up the most to forwards", p1(hi[0]), "FORWARD PTS ALLOWED / GAME"], [NAME[lo[1]].upper(), "give up the least to forwards", p1(lo[0]), "FORWARD PTS ALLOWED / GAME"], ["THE GAP", f"league average is {p1(avg)}", p1(hi[0] - lo[0]), "POINTS BETWEEN THEM"]]
+    spec("howto_defense_vs_position", "HOW TO", "Teaches the app's Defense vs Position page with the real top and bottom team.",
+         [NAME[hi[1]].upper(), f"ALLOW {p1(hi[0])} TO FORWARDS"], f"{NAME[lo[1]]} allow just {p1(lo[0])}.", "HOW TO READ DEFENSE VS POSITION", rows,
+         ["Pick the position, then", "look at what the defense", "allows to that position."],
+         cap(f"🧠 HOW TO READ DEFENSE VS POSITION: {NAME[hi[1]].upper()} ALLOW {p1(hi[0])} TO FORWARDS", f"Opposing forwards combine for {p1(hi[0])} points a game against the {NAME[hi[1]]} but just {p1(lo[0])} against the {NAME[lo[1]]}. League average: {p1(avg)}. Open Defense vs Position in the app, pick a position and compare the team to the league line.", "a good matchup can be worth more than a good night of rest.", "Which defense do you fear most? One team.", "#HowTo #DefenseVsPosition"), cover_t=5.8)
+FN = dict(tmout=tmout, b2b=b2b, q4=q4, zones=zones, howto_dvp=howto_dvp, rim=rim, ft_stars=ft_stars, orb=orb, tov=tov, ftr=ftr, pace=pace, net=net, threes=threes, dvp=dvp, transition=transition, assists=assists, rebounds=rebounds, howto=howto)
 for k in (want or FN):
     FN[k]()
 for i, s in specs.items():

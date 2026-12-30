@@ -1,0 +1,59 @@
+{
+ "id": "quiz_turnovers",
+ "series": "GUESS THE STAT",
+ "why": "Quiz: which team gives it away most; from the Team totals page.",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "MOST CARELESS",
+    "TEAM IN THE NBA?"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Guess before the reveal."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "MOST TURNOVERS PER GAME",
+   "rows": [
+    [
+     "HORNETS",
+     "CHA",
+     "17.3",
+     "TURNOVERS / GAME"
+    ],
+    [
+     "NETS",
+     "BKN",
+     "17.0",
+     "TURNOVERS / GAME"
+    ],
+    [
+     "JAZZ",
+     "UTA",
+     "16.5",
+     "TURNOVERS / GAME"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Fewest: 76ers at 12.0.",
+    "Every giveaway is a shot",
+    "the other team gets."
+   ]
+  }
+ ],
+ "caption": "🏀 WHICH TEAM TURNS IT OVER THE MOST? 😬\n\nTurnovers per game: Hornets 17.3, Nets 17.0, Jazz 16.5. The cleanest team: 76ers at 12.0.\n\nThe takeaway: turnovers cost a shot attempt, so they hide inside scoring numbers. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich team would you guess? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #Turnovers #NBATrivia",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}

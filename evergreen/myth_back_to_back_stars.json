@@ -1,0 +1,59 @@
+{
+ "id": "myth_back_to_back_stars",
+ "series": "MYTH",
+ "why": "Back-to-backs 'always hurt' is a classic fan argument; these stars scored MORE on the second night (stars.json names only).",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "MAXEY",
+    "26.8 ON BACK-TO-BACKS"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Versus 24.0 with rest."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "STARS WHO SCORE MORE ON NIGHT 2",
+   "rows": [
+    [
+     "TYRESE MAXEY",
+     "5 back-to-backs vs 27 rested games",
+     "26.8",
+     "PTS ON NIGHT 2 (VS 24.0)"
+    ],
+    [
+     "TRAE YOUNG",
+     "6 back-to-backs vs 27 rested games",
+     "20.3",
+     "PTS ON NIGHT 2 (VS 16.7)"
+    ],
+    [
+     "ACE BAILEY",
+     "5 back-to-backs vs 28 rested games",
+     "18.2",
+     "PTS ON NIGHT 2 (VS 14.2)"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Small samples (5-6 back-to-backs),",
+    "so treat it as a hint,",
+    "not a rule."
+   ]
+  }
+ ],
+ "caption": "🔥 THE BACK-TO-BACK MYTH? TYRESE MAXEY SCORES 26.8 ON NIGHT 2 (VS 24.0 RESTED)\n\nA back-to-back means the second game of consecutive days. Stars scoring more on night 2: Tyrese Maxey 26.8 vs 24.0 rested (5 games); Trae Young 20.3 vs 16.7 rested (6 games); Ace Bailey 18.2 vs 14.2 rested (5 games). Small samples, so a hint, not a rule.\n\nThe takeaway: one tired night is not a trend, so check the split before you assume. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nDo back-to-backs really matter? YES or NO. 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #BackToBack #NBAMyths",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}
