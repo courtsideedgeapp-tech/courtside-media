@@ -1,0 +1,18 @@
+[
+{"say":"Seven for sixteen. That's his record on this number. And he's still the one I can't stop looking at.","cap":"7 for 16. That's his record on this number. And he's still the one I can't stop looking at.","sc":"host","big":["7 FOR","16"],"face":[[0.02,0.36,"7/16"]]},
+{"say":"Ten games tonight. Let's find out what's real.","sc":"host","cap":"10 games tonight. Let's find out what's real.","big":["10 GAMES","TONIGHT"]},
+{"say":"First up. Trap, or truth?","sc":"host","cap":"First up. Trap, or truth?","big":["TRAP","OR TRUTH?"],"hit":1},
+{"say":"The model says Devin Booker goes under thirty and a half.","cap":"The model says Devin Booker goes under 30.5.","sc":"app","tag":"TRAP OR TRUTH","who":"DEVIN BOOKER","prop":"UNDER 30.5 PTS","ev":[[0,{"img":"bk_card","y":0}],[0.3,{"y":200}],[0.5,{"mark":[34,418,290,50]}]]},
+{"say":"Sounds smart, right? Now watch his last ten.","cap":"Sounds smart, right? Now watch his last 10.","sc":"app","ev":[[0,{"y":480}],[0.72,{"img":"bk_win","tap":[560,680]}]]},
+{"say":"Over. Over. Over! Nine times out of ten.","cap":"Over. Over. Over! 9 times out of 10.","sc":"app","ev":[[0,{"y":600,"z":1.15}],[0.1,{"mark":[300,885,520,190]}]],"face":[[0.5,1.25,"9/10"]]},
+{"say":"And Dillon Brooks is out. Without him, Booker goes from twenty five a night, to thirty one.","cap":"And Dillon Brooks is out. Without him, Booker goes from 25 a night, to 31.","sc":"app","ev":[[0,{"img":"bk_read","y":1230,"z":1.45}],[0.25,{"mark":[62,1549,500,30]}]],"face":[[0.55,0.76,"25"],[0.82,1.2,"31"]]},
+{"say":"So that under? It's a trap.","cap":"So that under? It's a trap.","sc":"host","big":["UNDER","30.5?"],"face":[[0.3,0.62,"_"],[0.66,1.5,"TRAP"]],"verdict":0.66,"tail":0.7},
+{"say":"Now. Into the film room.","cap":"Now. Into the film room.","sc":"host","big":["FILM","ROOM"],"hit":1},
+{"say":"Julian Strawther, Denver. Thirteen and a half points. This season, he's missed that more than he's hit it.","cap":"Julian Strawther, Denver. 13.5 points. This season, he's missed that more than he's hit it.","sc":"app","tag":"FILM ROOM","who":"JULIAN STRAWTHER","prop":"OVER 13.5 PTS","ev":[[0,{"img":"js_card","y":0,"z":1}],[0.25,{"y":200}],[0.5,{"y":420}],[0.6,{"mark":[55,643,200,72]}]]},
+{"say":"So why am I still here? His job changed. Fifteen minutes a night, up to twenty two.","cap":"So why am I still here? His job changed. 15 minutes a night, up to 22.","sc":"app","ev":[[0.2,{"y":1040,"z":1.5}],[0.45,{"mark":[50,1250,330,32]}]],"face":[[0.5,0.72,"15"],[0.8,1.25,"22"]]},
+{"say":"Last five games? Over in four.","cap":"Last 5 games? Over in 4.","sc":"app","ev":[[0,{"y":520,"z":1.12}],[0.35,{"img":"js_win","tap":[763,680]}],[0.55,{"mark":[380,885,345,190]}]],"face":[[0.55,1.3,"4/5"]]},
+{"say":"But against the Knicks? Oh for four.","cap":"But against the Knicks? 0 for 4.","sc":"app","ev":[[0,{"y":420,"z":1}],[0.3,{"mark":[868,643,197,72]}]],"face":[[0.55,1.3,"0/4"]],"tail":0.3},
+{"say":"So. Pick, or pass? The app gives it fifty five percent. And tonight, nothing clears our bar.","cap":"So. Pick, or pass? The app gives it 55%. And tonight, nothing clears our bar.","sc":"host","big":["PICK","OR PASS?"],"face":[[0.4,0.68,"55%"],[0.72,0.98,"_"]]},
+{"say":"That's a pass. I don't force picks.","cap":"That's a pass. I don't force picks.","sc":"host","big":["NO FORCED","PICKS"],"face":[[0.28,1.6,"PASS"]],"verdict":0.28,"tail":0.8},
+{"say":"Courtside Edge. Free research, invite only. Do the homework.","cap":"Courtside Edge. Free research, invite-only. Do the homework.","sc":"host","big":["COURTSIDE","EDGE"],"end":1,"tail":1.5}
+]
