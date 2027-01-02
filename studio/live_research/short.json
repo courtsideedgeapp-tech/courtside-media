@@ -1,0 +1,10 @@
+[
+{"say":"This player is seven for sixteen on this number, and he's still tonight's pick. Watch.","cap":"This player is 7 for 16 on this number, and he's still tonight's pick. Watch.","con":"Season: 7 of 16","ev":[[0,{"img":"m_read","y":300,"z":1,"cur":[300,700]}],[0.1,{"hl":[20,508,80,62],"cur":[60,545]}]]},
+{"say":"Julian Strawther, Denver. Over thirteen and a half points.","cap":"Julian Strawther, Denver. Over 13.5 points.","ev":[[0,{"y":60,"hl":null,"cur":[240,330]}]]},
+{"say":"First, the role. His minutes went from fifteen to twenty two.","cap":"First, the role. His minutes went from 15 to 22.","pro":"Role up: 15 to 22 minutes","ev":[[0,{"y":920,"hl":[18,1120,394,26],"cur":[300,1134]}]]},
+{"say":"Then I switch to the last five. Over in four.","cap":"Then I switch to the last 5. Over in 4.","pro":"Over in 4 of last 5","ev":[[0,{"y":500,"hl":null,"cur":[290,540]}],[0.45,{"img":"m_win","click":1,"y":640}],[0.6,{"hl":[60,730,310,200]}]]},
+{"say":"Derrick Jones Junior is out, and he's expected to start. Projection, nineteen.","cap":"Derrick Jones Jr. is out, and he's expected to start. Projection: 19.","pro":"Expected starter, proj. 19.2","ev":[[0,{"y":930,"hl":[18,1128,394,98],"cur":[250,1180]}]]},
+{"say":"What could beat it? He's oh for four against New York.","cap":"What could beat it? He's 0 for 4 against New York.","con":"0 for 4 vs Knicks","ev":[[0,{"y":330,"hl":[330,508,82,62],"cur":[370,545]}]]},
+{"say":"So it's a lean, not a lock. Strawther, over thirteen and a half. If he's not starting, I'm off it.","cap":"So it's a lean, not a lock. Strawther, over 13.5. If he's not starting, I'm off it.","verdict":["PICK","#35C585",0.3],"ev":[[0,{"y":60,"hl":[6,278,418,60],"cur":[240,310]}]]},
+{"say":"All of that is one app. The full breakdown is on the channel.","cap":"All of that is one app. The full breakdown is on the channel.","end":1,"ev":[[0,{"img":"m_props","y":480,"hl":null,"cur":[200,900]}]]}
+]
