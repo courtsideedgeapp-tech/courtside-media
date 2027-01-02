@@ -221,7 +221,39 @@ def howto_dvp():
          [NAME[hi[1]].upper(), f"ALLOW {p1(hi[0])} TO FORWARDS"], f"{NAME[lo[1]]} allow just {p1(lo[0])}.", "HOW TO READ DEFENSE VS POSITION", rows,
          ["Pick the position, then", "look at what the defense", "allows to that position."],
          cap(f"🧠 HOW TO READ DEFENSE VS POSITION: {NAME[hi[1]].upper()} ALLOW {p1(hi[0])} TO FORWARDS", f"Opposing forwards combine for {p1(hi[0])} points a game against the {NAME[hi[1]]} but just {p1(lo[0])} against the {NAME[lo[1]]}. League average: {p1(avg)}. Open Defense vs Position in the app, pick a position and compare the team to the league line.", "a good matchup can be worth more than a good night of rest.", "Which defense do you fear most? One team.", "#HowTo #DefenseVsPosition"), cover_t=5.8)
-FN = dict(tmout=tmout, b2b=b2b, q4=q4, zones=zones, howto_dvp=howto_dvp, rim=rim, ft_stars=ft_stars, orb=orb, tov=tov, ftr=ftr, pace=pace, net=net, threes=threes, dvp=dvp, transition=transition, assists=assists, rebounds=rebounds, howto=howto)
+
+def heat():
+    P = json.load(open(f"{D}/players.json"))
+    playing = {t["abbr"] for g in B["games"] for t in (g["away"], g["home"])}
+    TH = {"pts": ([15, 20, 25, 30, 35], "PTS"), "reb": ([6, 8, 10, 12, 14], "REB"), "ast": ([5, 6, 8, 10, 12], "AST"), "fg3m": ([3, 4, 5, 6], "3PM")}
+    best = {}
+    for q in P:
+        nm = q.get("name")
+        if nm not in STARS or q.get("team") not in playing or q.get("status") != "Active" or not q.get("logc"): continue
+        k = q["logc"]["k"]; rows = [dict(zip(k, r)) for r in q["logc"]["r"]]
+        rows = sorted([r for r in rows if r.get("season") == "2026-27" and (r.get("min") or 0) > 0], key=lambda r: r["d"], reverse=True)
+        for st, (ths, lab) in TH.items():
+            avg = sum((r.get(st) or 0) for r in rows) / max(len(rows), 1)
+            for t in ths:
+                if t < 0.7 * avg: continue
+                n = 0
+                for r in rows:
+                    if (r.get(st) or 0) >= t: n += 1
+                    else: break
+                if n >= 5 and ((nm, st) not in best or t > best[(nm, st)][1]): best[(nm, st)] = (n, t, lab, nm, q["team"], q.get("opp"), n * t / max(avg, 1))
+    seen, picks = set(), []
+    for v in sorted(best.values(), key=lambda v: -v[6]):
+        if v[3] in seen: continue
+        seen.add(v[3]); picks.append(v)
+        if len(picks) == 3: break
+    if len(picks) < 3: return
+    rows = [[n.upper(), f"{tm} vs {opp}", f"{c}", f"GAMES IN A ROW WITH {t}+ {lab}"] for c, t, lab, n, tm, opp, _ in picks]
+    top = picks[0]
+    spec("heat_daily", "DAILY HEAT CHECK", "Daily streak card for players in tonight's games; streaks are history (no lines, no picks).",
+         [top[3].split()[-1].upper(), f"{top[0]} STRAIGHT {top[1]}+ {top[2]}"], "Hottest streaks going into tonight.", "STREAKS GOING INTO TONIGHT", rows,
+         ["Streaks are history, not a forecast.", "Check the matchup and the minutes", "before you read anything into it."],
+         cap(f"🔥 DAILY HEAT CHECK: {top[3].upper()} HAS {top[1]}+ {top[2]} IN {top[0]} STRAIGHT", " ".join(f"{n} {c} straight with {t}+ {lab} (tonight: {tm} vs {opp})." for c, t, lab, n, tm, opp, _ in picks), "a streak tells you what happened, not what will; pair it with the matchup and minutes.", "Which streak ends first?", "#HeatCheck #NBAStreaks"), cover_t=5.8)
+FN = dict(heat=heat, tmout=tmout, b2b=b2b, q4=q4, zones=zones, howto_dvp=howto_dvp, rim=rim, ft_stars=ft_stars, orb=orb, tov=tov, ftr=ftr, pace=pace, net=net, threes=threes, dvp=dvp, transition=transition, assists=assists, rebounds=rebounds, howto=howto)
 for k in (want or FN):
     FN[k]()
 for i, s in specs.items():

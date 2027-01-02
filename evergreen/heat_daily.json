@@ -1,0 +1,59 @@
+{
+ "id": "heat_daily",
+ "series": "DAILY HEAT CHECK",
+ "why": "Daily streak card for players in tonight's games; streaks are history (no lines, no picks).",
+ "slides": [
+  {
+   "kind": "hook",
+   "dur": 3.4,
+   "lines": [
+    "DURANT",
+    "24 STRAIGHT 15+ PTS"
+   ],
+   "colors": [
+    "INK",
+    "GOLD"
+   ],
+   "size": 150,
+   "sub": "Hottest streaks going into tonight."
+  },
+  {
+   "kind": "rows",
+   "dur": 6.2,
+   "kick": "STREAKS GOING INTO TONIGHT",
+   "rows": [
+    [
+     "KEVIN DURANT",
+     "HOU vs DAL",
+     "24",
+     "GAMES IN A ROW WITH 15+ PTS"
+    ],
+    [
+     "VICTOR WEMBANYAMA",
+     "SAS vs WAS",
+     "20",
+     "GAMES IN A ROW WITH 25+ PTS"
+    ],
+    [
+     "LEBRON JAMES",
+     "PHI vs MIL",
+     "5",
+     "GAMES IN A ROW WITH 6+ AST"
+    ]
+   ]
+  },
+  {
+   "kind": "text",
+   "dur": 3.4,
+   "head": "THE TAKEAWAY",
+   "lines": [
+    "Streaks are history, not a forecast.",
+    "Check the matchup and the minutes",
+    "before you read anything into it."
+   ]
+  }
+ ],
+ "caption": "🔥 DAILY HEAT CHECK: KEVIN DURANT HAS 15+ PTS IN 24 STRAIGHT\n\nKevin Durant 24 straight with 15+ PTS (tonight: HOU vs DAL). Victor Wembanyama 20 straight with 25+ PTS (tonight: SAS vs WAS). LeBron James 5 straight with 6+ AST (tonight: PHI vs MIL).\n\nThe takeaway: a streak tells you what happened, not what will; pair it with the matchup and minutes. 🧠\n\n🔑 Invite-only beta (free app): comment INVITE and we'll send you one.\n\nWhich streak ends first? 👇\n\nResearch, not betting advice. Do the homework! 📊\n\n#NBA #NBAStats #BasketballAnalytics #CourtsideEdge #LearnBasketball #HeatCheck #NBAStreaks",
+ "endsub": "Comment INVITE for early access.",
+ "cover_t": 5.8
+}
